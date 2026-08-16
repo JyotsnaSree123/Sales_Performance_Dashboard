@@ -1,0 +1,91 @@
+{
+  "kpi": {
+    "totalSales": 1020888,
+    "totalProfit": 279123,
+    "marginPct": 27.3,
+    "totalOrders": 412,
+    "avgOrderValue": 2478
+  },
+  "categoryLabels": [
+    "Apparel",
+    "Electronics",
+    "Home & Kitchen",
+    "Sports",
+    "Beauty"
+  ],
+  "categoryValues": [
+    259836.0,
+    248725.0,
+    211089.0,
+    192735.0,
+    108503.0
+  ],
+  "regionLabels": [
+    "Hyderabad",
+    "Pune",
+    "Bangalore",
+    "Delhi",
+    "Mumbai",
+    "Chennai"
+  ],
+  "regionRevenue": [
+    243583.0,
+    202057.0,
+    190641.0,
+    150467.0,
+    118860.0,
+    115280.0
+  ],
+  "regionProfit": [
+    68021.0,
+    53177.0,
+    53422.0,
+    42191.0,
+    28934.0,
+    33378.0
+  ],
+  "monthLabels": [
+    "Jan 2026",
+    "Feb 2026",
+    "Mar 2026",
+    "Apr 2026",
+    "May 2026",
+    "Jun 2026"
+  ],
+  "monthValues": [
+    159953.0,
+    140719.0,
+    153365.0,
+    171727.0,
+    223964.0,
+    171160.0
+  ],
+  "topProductLabels": [
+    "Mixer Grinder",
+    "Denim Jacket",
+    "Dumbbell Set",
+    "Running Shoes",
+    "Wireless Earbuds"
+  ],
+  "topProductValues": [
+    110963.0,
+    83958.0,
+    81363.0,
+    79968.0,
+    59970.0
+  ],
+  "topCustomerLabels": [
+    "Customer 8",
+    "Customer 3",
+    "Customer 30",
+    "Customer 37",
+    "Customer 51"
+  ],
+  "topCustomerValues": [
+    37980.0,
+    37868.0,
+    37576.0,
+    32476.0,
+    29383.0
+  ]
+}

@@ -1,0 +1,413 @@
+OrderID,OrderDate,CustomerID,CustomerName,Region,ProductCategory,Product,Quantity,UnitPrice,Sales,Profit
+SO5284,2026-01-02,CUST043,Customer 43,Bangalore,Beauty,Lip Balm Set,2,349.0,698.0,256.53
+SO5347,2026-01-03,CUST005,Customer 5,Chennai,Apparel,Denim Jacket,2,1999.0,3998.0,1442.51
+SO5032,2026-01-03,CUST052,Customer 52,Chennai,Home & Kitchen,LED Desk Lamp,2,899.0,1798.0,348.17
+SO5354,2026-01-04,CUST002,Customer 2,Hyderabad,Sports,Yoga Mat,2,599.0,1198.0,303.14
+SO5363,2026-01-04,CUST003,Customer 3,Hyderabad,Beauty,Face Serum,4,799.0,3196.0,1267.73
+SO5409,2026-01-07,CUST031,Customer 31,Mumbai,Home & Kitchen,LED Desk Lamp,1,899.0,899.0,226.94
+SO5369,2026-01-07,CUST001,Customer 1,Delhi,Apparel,Denim Jacket,4,1999.0,7996.0,2604.0
+SO5127,2026-01-07,CUST044,Customer 44,Chennai,Home & Kitchen,Non-Stick Pan,1,699.0,699.0,171.56
+SO5313,2026-01-07,CUST010,Customer 10,Hyderabad,Beauty,Body Lotion,1,449.0,449.0,162.55
+SO5052,2026-01-07,CUST052,Customer 52,Chennai,Home & Kitchen,Electric Kettle,1,1199.0,1199.0,290.17
+SO5139,2026-01-08,CUST020,Customer 20,Bangalore,Electronics,Laptop Stand,2,799.0,1598.0,270.21
+SO5202,2026-01-09,CUST025,Customer 25,Pune,Home & Kitchen,Mixer Grinder,4,2999.0,11996.0,2240.03
+SO5185,2026-01-10,CUST051,Customer 51,Pune,Electronics,Bluetooth Speaker,1,1499.0,1499.0,240.79
+SO5245,2026-01-10,CUST015,Customer 15,Pune,Electronics,Laptop Stand,2,799.0,1598.0,225.7
+SO5392,2026-01-10,CUST020,Customer 20,Bangalore,Sports,Resistance Bands,1,399.0,399.0,108.93
+SO5098,2026-01-10,CUST053,Customer 53,Hyderabad,Home & Kitchen,Storage Containers,3,449.0,1347.0,288.53
+SO5364,2026-01-10,CUST060,Customer 60,Pune,Apparel,Denim Jacket,5,1999.0,9995.0,3534.73
+SO5155,2026-01-12,CUST034,Customer 34,Pune,Beauty,Lip Balm Set,2,349.0,698.0,306.32
+SO5382,2026-01-13,CUST003,Customer 3,Hyderabad,Home & Kitchen,Non-Stick Pan,4,699.0,2796.0,659.13
+SO5065,2026-01-13,CUST056,Customer 56,Pune,Sports,Dumbbell Set,2,2199.0,4398.0,1154.36
+SO5266,2026-01-13,CUST039,Customer 39,Mumbai,Electronics,Power Bank,2,999.0,1998.0,398.12
+SO5020,2026-01-14,CUST027,Customer 27,Delhi,Home & Kitchen,Storage Containers,2,449.0,898.0,182.56
+SO5083,2026-01-14,CUST009,Customer 9,Delhi,Electronics,Laptop Stand,1,799.0,799.0,133.01
+SO5100,2026-01-14,CUST041,Customer 41,Chennai,Beauty,Lip Balm Set,1,349.0,349.0,128.65
+SO5166,2026-01-15,CUST030,Customer 30,Pune,Electronics,Bluetooth Speaker,2,1499.0,2998.0,620.06
+SO5267,2026-01-15,CUST049,Customer 49,Chennai,Beauty,Sunscreen SPF50,4,549.0,2196.0,913.01
+SO5212,2026-01-15,CUST033,Customer 33,Mumbai,Apparel,Formal Shirt,4,899.0,3596.0,1313.8
+SO5200,2026-01-15,CUST028,Customer 28,Delhi,Home & Kitchen,LED Desk Lamp,1,899.0,899.0,217.91
+SO5218,2026-01-16,CUST030,Customer 30,Pune,Sports,Cricket Bat,1,1799.0,1799.0,539.2
+SO5412,2026-01-16,CUST054,Customer 54,Delhi,Home & Kitchen,Electric Kettle,1,1199.0,1199.0,306.95
+SO5088,2026-01-16,CUST020,Customer 20,Bangalore,Beauty,Lip Balm Set,2,349.0,698.0,286.88
+SO5269,2026-01-16,CUST027,Customer 27,Delhi,Beauty,Sunscreen SPF50,1,549.0,549.0,213.43
+SO5092,2026-01-16,CUST053,Customer 53,Hyderabad,Apparel,Running Shoes,1,2499.0,2499.0,917.28
+SO5235,2026-01-16,CUST056,Customer 56,Pune,Beauty,Lip Balm Set,3,349.0,1047.0,393.27
+SO5209,2026-01-17,CUST040,Customer 40,Chennai,Beauty,Sunscreen SPF50,4,549.0,2196.0,791.45
+SO5085,2026-01-17,CUST056,Customer 56,Pune,Electronics,Bluetooth Speaker,2,1499.0,2998.0,494.31
+SO5366,2026-01-18,CUST003,Customer 3,Hyderabad,Apparel,Winter Hoodie,5,1599.0,7995.0,2725.4
+SO5296,2026-01-19,CUST019,Customer 19,Hyderabad,Electronics,Laptop Stand,3,799.0,2397.0,435.73
+SO5140,2026-01-19,CUST046,Customer 46,Hyderabad,Electronics,Power Bank,4,999.0,3996.0,870.1
+SO5017,2026-01-19,CUST038,Customer 38,Delhi,Beauty,Sunscreen SPF50,1,549.0,549.0,211.0
+SO5282,2026-01-20,CUST034,Customer 34,Pune,Beauty,Face Serum,1,799.0,799.0,309.24
+SO5240,2026-01-21,CUST003,Customer 3,Hyderabad,Apparel,Running Shoes,1,2499.0,2499.0,810.1
+SO5186,2026-01-21,CUST040,Customer 40,Chennai,Sports,Football,1,699.0,699.0,204.67
+SO5293,2026-01-21,CUST051,Customer 51,Pune,Sports,Dumbbell Set,5,2199.0,10995.0,3362.36
+SO5356,2026-01-22,CUST040,Customer 40,Chennai,Beauty,Body Lotion,1,449.0,449.0,184.72
+SO5400,2026-01-23,CUST041,Customer 41,Chennai,Home & Kitchen,Electric Kettle,4,1199.0,4796.0,1152.78
+SO5331,2026-01-23,CUST029,Customer 29,Delhi,Home & Kitchen,Non-Stick Pan,1,699.0,699.0,145.73
+SO5183,2026-01-24,CUST010,Customer 10,Hyderabad,Sports,Resistance Bands,3,399.0,1197.0,375.83
+SO5297,2026-01-24,CUST021,Customer 21,Bangalore,Apparel,Formal Shirt,1,899.0,899.0,334.07
+SO5250,2026-01-25,CUST006,Customer 6,Bangalore,Beauty,Hair Dryer,1,1299.0,1299.0,556.28
+SO5420,2026-01-26,CUST060,Customer 60,Pune,Beauty,Face Serum,1,799.0,799.0,335.73
+SO5082,2026-01-26,CUST039,Customer 39,Mumbai,Beauty,Body Lotion,1,449.0,449.0,184.03
+SO5002,2026-01-26,CUST055,Customer 55,Mumbai,Home & Kitchen,Non-Stick Pan,1,699.0,699.0,178.98
+SO5404,2026-01-27,CUST002,Customer 2,Hyderabad,Electronics,Bluetooth Speaker,1,1499.0,1499.0,308.97
+SO5224,2026-01-28,CUST035,Customer 35,Chennai,Sports,Cricket Bat,1,1799.0,1799.0,484.68
+SO5054,2026-01-28,CUST042,Customer 42,Bangalore,Apparel,Denim Jacket,2,1999.0,3998.0,1525.58
+SO5310,2026-01-28,CUST041,Customer 41,Chennai,Beauty,Body Lotion,4,449.0,1796.0,685.47
+SO5316,2026-01-28,CUST055,Customer 55,Mumbai,Electronics,Wireless Earbuds,1,1999.0,1999.0,391.16
+SO5008,2026-01-29,CUST006,Customer 6,Bangalore,Beauty,Lip Balm Set,3,349.0,1047.0,449.47
+SO5069,2026-01-30,CUST011,Customer 11,Delhi,Home & Kitchen,Mixer Grinder,2,2999.0,5998.0,1115.41
+SO5102,2026-01-30,CUST027,Customer 27,Delhi,Electronics,Laptop Stand,1,799.0,799.0,152.54
+SO5329,2026-01-30,CUST033,Customer 33,Mumbai,Sports,Resistance Bands,1,399.0,399.0,109.15
+SO5323,2026-01-30,CUST008,Customer 8,Bangalore,Apparel,Running Shoes,1,2499.0,2499.0,906.68
+SO5142,2026-01-30,CUST007,Customer 7,Bangalore,Beauty,Lip Balm Set,3,349.0,1047.0,398.01
+SO5148,2026-01-30,CUST055,Customer 55,Mumbai,Electronics,Bluetooth Speaker,2,1499.0,2998.0,540.28
+SO5016,2026-01-31,CUST058,Customer 58,Mumbai,Home & Kitchen,Storage Containers,2,449.0,898.0,174.82
+SO5275,2026-01-31,CUST014,Customer 14,Hyderabad,Home & Kitchen,Non-Stick Pan,4,699.0,2796.0,617.66
+SO5376,2026-01-31,CUST020,Customer 20,Bangalore,Apparel,Formal Shirt,2,899.0,1798.0,603.26
+SO5262,2026-01-31,CUST042,Customer 42,Bangalore,Beauty,Sunscreen SPF50,4,549.0,2196.0,964.49
+SO5055,2026-02-01,CUST004,Customer 4,Delhi,Beauty,Lip Balm Set,2,349.0,698.0,284.67
+SO5047,2026-02-01,CUST021,Customer 21,Bangalore,Home & Kitchen,LED Desk Lamp,2,899.0,1798.0,368.48
+SO5220,2026-02-01,CUST021,Customer 21,Bangalore,Beauty,Face Serum,1,799.0,799.0,341.92
+SO5335,2026-02-02,CUST018,Customer 18,Hyderabad,Sports,Yoga Mat,4,599.0,2396.0,583.86
+SO5174,2026-02-02,CUST042,Customer 42,Bangalore,Beauty,Lip Balm Set,3,349.0,1047.0,395.89
+SO5211,2026-02-02,CUST044,Customer 44,Chennai,Sports,Football,2,699.0,1398.0,396.89
+SO5048,2026-02-02,CUST045,Customer 45,Hyderabad,Home & Kitchen,Storage Containers,1,449.0,449.0,99.5
+SO5345,2026-02-03,CUST056,Customer 56,Pune,Home & Kitchen,Non-Stick Pan,1,699.0,699.0,148.1
+SO5104,2026-02-04,CUST033,Customer 33,Mumbai,Apparel,Winter Hoodie,3,1599.0,4797.0,1682.24
+SO5192,2026-02-04,CUST048,Customer 48,Hyderabad,Electronics,Laptop Stand,3,799.0,2397.0,507.63
+SO5059,2026-02-05,CUST058,Customer 58,Mumbai,Home & Kitchen,Mixer Grinder,2,2999.0,5998.0,1101.34
+SO5243,2026-02-05,CUST007,Customer 7,Bangalore,Home & Kitchen,Storage Containers,2,449.0,898.0,227.36
+SO5325,2026-02-05,CUST011,Customer 11,Delhi,Apparel,Winter Hoodie,2,1599.0,3198.0,1235.67
+SO5394,2026-02-06,CUST002,Customer 2,Hyderabad,Home & Kitchen,Non-Stick Pan,1,699.0,699.0,169.24
+SO5371,2026-02-06,CUST004,Customer 4,Delhi,Sports,Football,5,699.0,3495.0,866.98
+SO5314,2026-02-06,CUST054,Customer 54,Delhi,Electronics,Wireless Earbuds,4,1999.0,7996.0,1735.23
+SO5233,2026-02-07,CUST050,Customer 50,Chennai,Beauty,Body Lotion,3,449.0,1347.0,547.09
+SO5301,2026-02-07,CUST020,Customer 20,Bangalore,Apparel,Running Shoes,1,2499.0,2499.0,785.02
+SO5279,2026-02-09,CUST047,Customer 47,Mumbai,Beauty,Body Lotion,1,449.0,449.0,186.85
+SO5264,2026-02-09,CUST016,Customer 16,Mumbai,Sports,Dumbbell Set,2,2199.0,4398.0,1237.89
+SO5110,2026-02-09,CUST056,Customer 56,Pune,Apparel,Formal Shirt,2,899.0,1798.0,568.45
+SO5130,2026-02-09,CUST038,Customer 38,Delhi,Beauty,Lip Balm Set,3,349.0,1047.0,419.7
+SO5342,2026-02-10,CUST057,Customer 57,Hyderabad,Apparel,Denim Jacket,2,1999.0,3998.0,1390.82
+SO5406,2026-02-10,CUST039,Customer 39,Mumbai,Sports,Dumbbell Set,4,2199.0,8796.0,2741.2
+SO5012,2026-02-11,CUST010,Customer 10,Hyderabad,Beauty,Sunscreen SPF50,1,549.0,549.0,240.24
+SO5161,2026-02-13,CUST015,Customer 15,Pune,Home & Kitchen,Mixer Grinder,1,2999.0,2999.0,628.06
+SO5236,2026-02-14,CUST025,Customer 25,Pune,Sports,Resistance Bands,1,399.0,399.0,118.82
+SO5383,2026-02-14,CUST025,Customer 25,Pune,Sports,Yoga Mat,2,599.0,1198.0,347.8
+SO5249,2026-02-14,CUST044,Customer 44,Chennai,Home & Kitchen,LED Desk Lamp,3,899.0,2697.0,693.37
+SO5291,2026-02-15,CUST037,Customer 37,Bangalore,Home & Kitchen,LED Desk Lamp,2,899.0,1798.0,328.03
+SO5073,2026-02-15,CUST046,Customer 46,Hyderabad,Home & Kitchen,Storage Containers,1,449.0,449.0,81.02
+SO5198,2026-02-16,CUST039,Customer 39,Mumbai,Electronics,Power Bank,5,999.0,4995.0,1057.79
+SO5193,2026-02-16,CUST045,Customer 45,Hyderabad,Apparel,Formal Shirt,2,899.0,1798.0,686.9
+SO5178,2026-02-16,CUST025,Customer 25,Pune,Apparel,Winter Hoodie,1,1599.0,1599.0,545.16
+SO5274,2026-02-18,CUST003,Customer 3,Hyderabad,Beauty,Body Lotion,4,449.0,1796.0,777.77
+SO5351,2026-02-18,CUST034,Customer 34,Pune,Home & Kitchen,Electric Kettle,2,1199.0,2398.0,528.16
+SO5077,2026-02-18,CUST001,Customer 1,Delhi,Home & Kitchen,LED Desk Lamp,2,899.0,1798.0,434.58
+SO5416,2026-02-19,CUST011,Customer 11,Delhi,Sports,Dumbbell Set,5,2199.0,10995.0,3033.25
+SO5181,2026-02-21,CUST027,Customer 27,Delhi,Beauty,Body Lotion,5,449.0,2245.0,869.46
+SO5306,2026-02-21,CUST008,Customer 8,Bangalore,Sports,Cricket Bat,4,1799.0,7196.0,2288.82
+SO5015,2026-02-21,CUST049,Customer 49,Chennai,Apparel,Winter Hoodie,3,1599.0,4797.0,1556.85
+SO5194,2026-02-21,CUST013,Customer 13,Pune,Electronics,Bluetooth Speaker,1,1499.0,1499.0,285.78
+SO5367,2026-02-21,CUST030,Customer 30,Pune,Electronics,Laptop Stand,1,799.0,799.0,173.3
+SO5134,2026-02-22,CUST009,Customer 9,Delhi,Home & Kitchen,Electric Kettle,3,1199.0,3597.0,744.61
+SO5257,2026-02-22,CUST029,Customer 29,Delhi,Home & Kitchen,LED Desk Lamp,1,899.0,899.0,229.15
+SO5319,2026-02-24,CUST025,Customer 25,Pune,Beauty,Lip Balm Set,1,349.0,349.0,130.01
+SO5339,2026-02-24,CUST014,Customer 14,Hyderabad,Beauty,Lip Balm Set,5,349.0,1745.0,694.39
+SO5025,2026-02-25,CUST010,Customer 10,Hyderabad,Beauty,Lip Balm Set,1,349.0,349.0,138.37
+SO5283,2026-02-25,CUST046,Customer 46,Hyderabad,Apparel,Cotton T-Shirt,1,499.0,499.0,169.68
+SO5223,2026-02-25,CUST030,Customer 30,Pune,Sports,Resistance Bands,5,399.0,1995.0,493.75
+SO5259,2026-02-25,CUST017,Customer 17,Hyderabad,Electronics,Power Bank,3,999.0,2997.0,556.26
+SO5131,2026-02-25,CUST003,Customer 3,Hyderabad,Sports,Cricket Bat,2,1799.0,3598.0,983.67
+SO5312,2026-02-26,CUST001,Customer 1,Delhi,Sports,Yoga Mat,1,599.0,599.0,147.52
+SO5176,2026-02-27,CUST050,Customer 50,Chennai,Apparel,Running Shoes,2,2499.0,4998.0,1619.1
+SO5125,2026-02-27,CUST010,Customer 10,Hyderabad,Sports,Yoga Mat,3,599.0,1797.0,464.05
+SO5157,2026-02-28,CUST009,Customer 9,Delhi,Sports,Dumbbell Set,1,2199.0,2199.0,646.0
+SO5090,2026-03-01,CUST031,Customer 31,Mumbai,Sports,Resistance Bands,1,399.0,399.0,110.83
+SO5374,2026-03-01,CUST021,Customer 21,Bangalore,Sports,Cricket Bat,2,1799.0,3598.0,1060.12
+SO5039,2026-03-02,CUST048,Customer 48,Hyderabad,Sports,Resistance Bands,1,399.0,399.0,117.6
+SO5112,2026-03-02,CUST003,Customer 3,Hyderabad,Sports,Resistance Bands,2,399.0,798.0,201.81
+SO5184,2026-03-02,CUST026,Customer 26,Bangalore,Sports,Yoga Mat,2,599.0,1198.0,371.6
+SO5027,2026-03-02,CUST039,Customer 39,Mumbai,Apparel,Cotton T-Shirt,1,499.0,499.0,162.66
+SO5023,2026-03-02,CUST060,Customer 60,Pune,Electronics,Wireless Earbuds,3,1999.0,5997.0,979.74
+SO5292,2026-03-03,CUST020,Customer 20,Bangalore,Sports,Yoga Mat,1,599.0,599.0,145.55
+SO5389,2026-03-03,CUST007,Customer 7,Bangalore,Apparel,Denim Jacket,1,1999.0,1999.0,739.73
+SO5089,2026-03-03,CUST043,Customer 43,Bangalore,Apparel,Running Shoes,1,2499.0,2499.0,952.06
+SO5271,2026-03-03,CUST049,Customer 49,Chennai,Sports,Dumbbell Set,2,2199.0,4398.0,1340.29
+SO5160,2026-03-04,CUST028,Customer 28,Delhi,Home & Kitchen,Non-Stick Pan,3,699.0,2097.0,499.63
+SO5031,2026-03-04,CUST057,Customer 57,Hyderabad,Apparel,Running Shoes,1,2499.0,2499.0,896.15
+SO5300,2026-03-04,CUST058,Customer 58,Mumbai,Electronics,Laptop Stand,5,799.0,3995.0,586.58
+SO5302,2026-03-05,CUST024,Customer 24,Hyderabad,Sports,Yoga Mat,1,599.0,599.0,169.22
+SO5221,2026-03-05,CUST056,Customer 56,Pune,Home & Kitchen,Storage Containers,2,449.0,898.0,208.88
+SO5237,2026-03-05,CUST031,Customer 31,Mumbai,Home & Kitchen,LED Desk Lamp,1,899.0,899.0,182.01
+SO5040,2026-03-05,CUST052,Customer 52,Chennai,Home & Kitchen,Storage Containers,2,449.0,898.0,193.26
+SO5286,2026-03-06,CUST013,Customer 13,Pune,Apparel,Denim Jacket,2,1999.0,3998.0,1250.88
+SO5156,2026-03-07,CUST014,Customer 14,Hyderabad,Apparel,Running Shoes,3,2499.0,7497.0,2469.25
+SO5362,2026-03-07,CUST011,Customer 11,Delhi,Sports,Resistance Bands,1,399.0,399.0,116.29
+SO5116,2026-03-07,CUST041,Customer 41,Chennai,Apparel,Formal Shirt,1,899.0,899.0,341.37
+SO5076,2026-03-08,CUST014,Customer 14,Hyderabad,Apparel,Formal Shirt,1,899.0,899.0,331.12
+SO5378,2026-03-08,CUST004,Customer 4,Delhi,Sports,Resistance Bands,2,399.0,798.0,193.01
+SO5216,2026-03-09,CUST042,Customer 42,Bangalore,Electronics,Wireless Earbuds,3,1999.0,5997.0,953.4
+SO5137,2026-03-09,CUST021,Customer 21,Bangalore,Apparel,Winter Hoodie,1,1599.0,1599.0,562.05
+SO5034,2026-03-09,CUST044,Customer 44,Chennai,Home & Kitchen,Electric Kettle,2,1199.0,2398.0,613.67
+SO5360,2026-03-10,CUST011,Customer 11,Delhi,Beauty,Hair Dryer,1,1299.0,1299.0,527.44
+SO5003,2026-03-10,CUST023,Customer 23,Pune,Apparel,Running Shoes,1,2499.0,2499.0,921.03
+SO5251,2026-03-10,CUST025,Customer 25,Pune,Electronics,Bluetooth Speaker,1,1499.0,1499.0,245.17
+SO5080,2026-03-11,CUST023,Customer 23,Pune,Beauty,Hair Dryer,3,1299.0,3897.0,1439.04
+SO5058,2026-03-12,CUST032,Customer 32,Bangalore,Home & Kitchen,LED Desk Lamp,2,899.0,1798.0,351.83
+SO5035,2026-03-12,CUST041,Customer 41,Chennai,Electronics,Wireless Earbuds,1,1999.0,1999.0,434.28
+SO5333,2026-03-13,CUST037,Customer 37,Bangalore,Apparel,Cotton T-Shirt,1,499.0,499.0,155.26
+SO5388,2026-03-13,CUST002,Customer 2,Hyderabad,Beauty,Sunscreen SPF50,4,549.0,2196.0,821.73
+SO5096,2026-03-13,CUST042,Customer 42,Bangalore,Sports,Resistance Bands,1,399.0,399.0,111.52
+SO5276,2026-03-14,CUST036,Customer 36,Hyderabad,Sports,Dumbbell Set,1,2199.0,2199.0,615.99
+SO5105,2026-03-14,CUST018,Customer 18,Hyderabad,Home & Kitchen,LED Desk Lamp,3,899.0,2697.0,681.28
+SO5084,2026-03-14,CUST056,Customer 56,Pune,Sports,Yoga Mat,1,599.0,599.0,146.81
+SO5120,2026-03-15,CUST048,Customer 48,Hyderabad,Electronics,Laptop Stand,2,799.0,1598.0,292.67
+SO5187,2026-03-15,CUST028,Customer 28,Delhi,Beauty,Body Lotion,1,449.0,449.0,190.99
+SO5244,2026-03-15,CUST042,Customer 42,Bangalore,Sports,Football,1,699.0,699.0,188.46
+SO5246,2026-03-16,CUST051,Customer 51,Pune,Electronics,Power Bank,2,999.0,1998.0,428.1
+SO5217,2026-03-16,CUST057,Customer 57,Hyderabad,Electronics,Power Bank,2,999.0,1998.0,331.73
+SO5307,2026-03-16,CUST046,Customer 46,Hyderabad,Electronics,Power Bank,1,999.0,999.0,181.12
+SO5253,2026-03-17,CUST045,Customer 45,Hyderabad,Beauty,Hair Dryer,1,1299.0,1299.0,556.09
+SO5263,2026-03-18,CUST049,Customer 49,Chennai,Apparel,Cotton T-Shirt,1,499.0,499.0,160.28
+SO5113,2026-03-18,CUST029,Customer 29,Delhi,Electronics,Wireless Earbuds,1,1999.0,1999.0,428.54
+SO5346,2026-03-18,CUST021,Customer 21,Bangalore,Electronics,Wireless Earbuds,1,1999.0,1999.0,378.35
+SO5093,2026-03-19,CUST008,Customer 8,Bangalore,Home & Kitchen,Storage Containers,2,449.0,898.0,216.29
+SO5086,2026-03-19,CUST010,Customer 10,Hyderabad,Electronics,Smartwatch,3,3499.0,10497.0,1742.66
+SO5395,2026-03-19,CUST038,Customer 38,Delhi,Home & Kitchen,Storage Containers,1,449.0,449.0,93.06
+SO5343,2026-03-20,CUST004,Customer 4,Delhi,Home & Kitchen,Electric Kettle,1,1199.0,1199.0,232.43
+SO5152,2026-03-21,CUST022,Customer 22,Pune,Sports,Football,1,699.0,699.0,181.16
+SO5158,2026-03-22,CUST030,Customer 30,Pune,Sports,Yoga Mat,4,599.0,2396.0,721.03
+SO5005,2026-03-22,CUST053,Customer 53,Hyderabad,Electronics,Smartwatch,1,3499.0,3499.0,533.53
+SO5321,2026-03-22,CUST034,Customer 34,Pune,Home & Kitchen,Storage Containers,5,449.0,2245.0,502.74
+SO5229,2026-03-23,CUST021,Customer 21,Bangalore,Beauty,Sunscreen SPF50,4,549.0,2196.0,947.27
+SO5206,2026-03-23,CUST006,Customer 6,Bangalore,Apparel,Formal Shirt,3,899.0,2697.0,838.05
+SO5219,2026-03-23,CUST010,Customer 10,Hyderabad,Home & Kitchen,LED Desk Lamp,1,899.0,899.0,208.54
+SO5097,2026-03-24,CUST023,Customer 23,Pune,Electronics,Power Bank,1,999.0,999.0,181.64
+SO5377,2026-03-25,CUST014,Customer 14,Hyderabad,Beauty,Face Serum,3,799.0,2397.0,1024.93
+SO5159,2026-03-25,CUST026,Customer 26,Bangalore,Home & Kitchen,Non-Stick Pan,1,699.0,699.0,139.11
+SO5141,2026-03-25,CUST041,Customer 41,Chennai,Home & Kitchen,LED Desk Lamp,2,899.0,1798.0,462.08
+SO5289,2026-03-26,CUST055,Customer 55,Mumbai,Electronics,Power Bank,1,999.0,999.0,162.76
+SO5111,2026-03-26,CUST042,Customer 42,Bangalore,Beauty,Lip Balm Set,1,349.0,349.0,133.73
+SO5042,2026-03-26,CUST043,Customer 43,Bangalore,Apparel,Cotton T-Shirt,1,499.0,499.0,174.46
+SO5303,2026-03-27,CUST001,Customer 1,Delhi,Apparel,Running Shoes,4,2499.0,9996.0,3531.1
+SO5106,2026-03-27,CUST035,Customer 35,Chennai,Apparel,Formal Shirt,2,899.0,1798.0,593.24
+SO5228,2026-03-27,CUST003,Customer 3,Hyderabad,Beauty,Face Serum,1,799.0,799.0,312.77
+SO5405,2026-03-28,CUST058,Customer 58,Mumbai,Electronics,Laptop Stand,5,799.0,3995.0,661.59
+SO5072,2026-03-29,CUST005,Customer 5,Chennai,Sports,Cricket Bat,2,1799.0,3598.0,920.72
+SO5169,2026-03-29,CUST007,Customer 7,Bangalore,Electronics,Power Bank,3,999.0,2997.0,429.36
+SO5117,2026-03-30,CUST011,Customer 11,Delhi,Home & Kitchen,LED Desk Lamp,1,899.0,899.0,219.62
+SO5281,2026-04-01,CUST011,Customer 11,Delhi,Sports,Football,3,699.0,2097.0,652.59
+SO5391,2026-04-01,CUST002,Customer 2,Hyderabad,Home & Kitchen,LED Desk Lamp,3,899.0,2697.0,699.17
+SO5146,2026-04-01,CUST043,Customer 43,Bangalore,Beauty,Hair Dryer,1,1299.0,1299.0,471.47
+SO5191,2026-04-02,CUST017,Customer 17,Hyderabad,Sports,Cricket Bat,3,1799.0,5397.0,1335.48
+SO5203,2026-04-04,CUST037,Customer 37,Bangalore,Sports,Yoga Mat,1,599.0,599.0,151.51
+SO5126,2026-04-05,CUST035,Customer 35,Chennai,Electronics,Bluetooth Speaker,1,1499.0,1499.0,261.08
+SO5411,2026-04-05,CUST024,Customer 24,Hyderabad,Sports,Dumbbell Set,4,2199.0,8796.0,2335.73
+SO5197,2026-04-05,CUST032,Customer 32,Bangalore,Home & Kitchen,Electric Kettle,2,1199.0,2398.0,570.91
+SO5144,2026-04-06,CUST021,Customer 21,Bangalore,Home & Kitchen,Storage Containers,2,449.0,898.0,183.26
+SO5145,2026-04-06,CUST028,Customer 28,Delhi,Electronics,Wireless Earbuds,1,1999.0,1999.0,325.41
+SO5365,2026-04-06,CUST053,Customer 53,Hyderabad,Home & Kitchen,Mixer Grinder,1,2999.0,2999.0,765.7
+SO5380,2026-04-06,CUST013,Customer 13,Pune,Apparel,Denim Jacket,3,1999.0,5997.0,1994.29
+SO5295,2026-04-07,CUST015,Customer 15,Pune,Sports,Football,1,699.0,699.0,174.87
+SO5370,2026-04-07,CUST001,Customer 1,Delhi,Electronics,Bluetooth Speaker,3,1499.0,4497.0,654.53
+SO5261,2026-04-07,CUST058,Customer 58,Mumbai,Sports,Cricket Bat,1,1799.0,1799.0,520.27
+SO5070,2026-04-07,CUST044,Customer 44,Chennai,Home & Kitchen,LED Desk Lamp,4,899.0,3596.0,931.19
+SO5326,2026-04-09,CUST032,Customer 32,Bangalore,Home & Kitchen,Non-Stick Pan,1,699.0,699.0,167.08
+SO5385,2026-04-09,CUST004,Customer 4,Delhi,Beauty,Lip Balm Set,1,349.0,349.0,146.16
+SO5024,2026-04-10,CUST011,Customer 11,Delhi,Sports,Yoga Mat,1,599.0,599.0,161.32
+SO5390,2026-04-10,CUST037,Customer 37,Bangalore,Electronics,Smartwatch,3,3499.0,10497.0,2147.13
+SO5173,2026-04-11,CUST042,Customer 42,Bangalore,Home & Kitchen,Mixer Grinder,2,2999.0,5998.0,1325.36
+SO5064,2026-04-11,CUST035,Customer 35,Chennai,Apparel,Winter Hoodie,1,1599.0,1599.0,541.33
+SO5006,2026-04-12,CUST014,Customer 14,Hyderabad,Beauty,Hair Dryer,2,1299.0,2598.0,967.7
+SO5318,2026-04-12,CUST041,Customer 41,Chennai,Apparel,Denim Jacket,2,1999.0,3998.0,1294.81
+SO5107,2026-04-16,CUST037,Customer 37,Bangalore,Apparel,Denim Jacket,1,1999.0,1999.0,685.32
+SO5143,2026-04-16,CUST029,Customer 29,Delhi,Apparel,Formal Shirt,4,899.0,3596.0,1257.81
+SO5231,2026-04-17,CUST022,Customer 22,Pune,Electronics,Bluetooth Speaker,2,1499.0,2998.0,610.35
+SO5272,2026-04-17,CUST036,Customer 36,Hyderabad,Sports,Yoga Mat,1,599.0,599.0,182.58
+SO5028,2026-04-18,CUST003,Customer 3,Hyderabad,Beauty,Body Lotion,2,449.0,898.0,360.22
+SO5402,2026-04-18,CUST025,Customer 25,Pune,Electronics,Wireless Earbuds,1,1999.0,1999.0,424.2
+SO5419,2026-04-18,CUST038,Customer 38,Delhi,Electronics,Laptop Stand,2,799.0,1598.0,309.69
+SO5234,2026-04-18,CUST002,Customer 2,Hyderabad,Electronics,Smartwatch,1,3499.0,3499.0,627.73
+SO5066,2026-04-18,CUST018,Customer 18,Hyderabad,Home & Kitchen,Storage Containers,3,449.0,1347.0,300.94
+SO5330,2026-04-19,CUST035,Customer 35,Chennai,Electronics,Power Bank,1,999.0,999.0,159.66
+SO5308,2026-04-19,CUST017,Customer 17,Hyderabad,Home & Kitchen,Electric Kettle,2,1199.0,2398.0,493.6
+SO5324,2026-04-19,CUST009,Customer 9,Delhi,Sports,Resistance Bands,2,399.0,798.0,209.39
+SO5349,2026-04-20,CUST047,Customer 47,Mumbai,Electronics,Laptop Stand,1,799.0,799.0,135.81
+SO5199,2026-04-20,CUST029,Customer 29,Delhi,Home & Kitchen,Mixer Grinder,2,2999.0,5998.0,1505.3
+SO5036,2026-04-20,CUST048,Customer 48,Hyderabad,Home & Kitchen,Electric Kettle,1,1199.0,1199.0,293.36
+SO5007,2026-04-20,CUST017,Customer 17,Hyderabad,Beauty,Body Lotion,3,449.0,1347.0,491.18
+SO5094,2026-04-21,CUST006,Customer 6,Bangalore,Sports,Football,2,699.0,1398.0,398.29
+SO5373,2026-04-22,CUST038,Customer 38,Delhi,Sports,Yoga Mat,2,599.0,1198.0,296.57
+SO5358,2026-04-22,CUST004,Customer 4,Delhi,Sports,Dumbbell Set,1,2199.0,2199.0,630.81
+SO5196,2026-04-22,CUST008,Customer 8,Bangalore,Home & Kitchen,Mixer Grinder,3,2999.0,8997.0,1870.81
+SO5315,2026-04-23,CUST023,Customer 23,Pune,Beauty,Lip Balm Set,2,349.0,698.0,297.96
+SO5109,2026-04-23,CUST056,Customer 56,Pune,Beauty,Hair Dryer,1,1299.0,1299.0,491.42
+SO5050,2026-04-24,CUST042,Customer 42,Bangalore,Beauty,Body Lotion,1,449.0,449.0,168.28
+SO5056,2026-04-24,CUST021,Customer 21,Bangalore,Beauty,Body Lotion,5,449.0,2245.0,973.77
+SO5165,2026-04-24,CUST029,Customer 29,Delhi,Home & Kitchen,Electric Kettle,1,1199.0,1199.0,224.48
+SO5078,2026-04-25,CUST042,Customer 42,Bangalore,Apparel,Formal Shirt,3,899.0,2697.0,852.05
+SO5021,2026-04-25,CUST013,Customer 13,Pune,Electronics,Smartwatch,1,3499.0,3499.0,661.13
+SO5298,2026-04-25,CUST006,Customer 6,Bangalore,Electronics,Smartwatch,1,3499.0,3499.0,550.27
+SO5179,2026-04-25,CUST040,Customer 40,Chennai,Apparel,Formal Shirt,1,899.0,899.0,346.06
+SO5258,2026-04-27,CUST009,Customer 9,Delhi,Electronics,Power Bank,2,999.0,1998.0,390.97
+SO5041,2026-04-28,CUST015,Customer 15,Pune,Electronics,Power Bank,1,999.0,999.0,149.61
+SO5372,2026-04-28,CUST045,Customer 45,Hyderabad,Beauty,Lip Balm Set,4,349.0,1396.0,504.6
+SO5248,2026-04-28,CUST022,Customer 22,Pune,Apparel,Cotton T-Shirt,1,499.0,499.0,193.28
+SO5167,2026-04-29,CUST039,Customer 39,Mumbai,Electronics,Laptop Stand,2,799.0,1598.0,264.73
+SO5075,2026-04-29,CUST057,Customer 57,Hyderabad,Electronics,Bluetooth Speaker,2,1499.0,2998.0,589.25
+SO5009,2026-04-30,CUST025,Customer 25,Pune,Beauty,Face Serum,1,799.0,799.0,326.06
+SO5222,2026-04-30,CUST032,Customer 32,Bangalore,Apparel,Denim Jacket,5,1999.0,9995.0,3552.87
+SO5277,2026-04-30,CUST033,Customer 33,Mumbai,Home & Kitchen,Mixer Grinder,4,2999.0,11996.0,2925.39
+SO5375,2026-04-30,CUST007,Customer 7,Bangalore,Electronics,Smartwatch,1,3499.0,3499.0,509.79
+SO5260,2026-05-01,CUST060,Customer 60,Pune,Beauty,Face Serum,4,799.0,3196.0,1175.41
+SO5410,2026-05-01,CUST020,Customer 20,Bangalore,Sports,Yoga Mat,3,599.0,1797.0,444.4
+SO5079,2026-05-02,CUST043,Customer 43,Bangalore,Apparel,Running Shoes,2,2499.0,4998.0,1692.71
+SO5068,2026-05-02,CUST010,Customer 10,Hyderabad,Electronics,Laptop Stand,1,799.0,799.0,163.14
+SO5019,2026-05-02,CUST031,Customer 31,Mumbai,Beauty,Body Lotion,1,449.0,449.0,177.16
+SO5057,2026-05-02,CUST058,Customer 58,Mumbai,Beauty,Lip Balm Set,1,349.0,349.0,128.11
+SO5414,2026-05-02,CUST035,Customer 35,Chennai,Beauty,Lip Balm Set,2,349.0,698.0,283.3
+SO5103,2026-05-04,CUST046,Customer 46,Hyderabad,Home & Kitchen,LED Desk Lamp,1,899.0,899.0,184.43
+SO5118,2026-05-04,CUST013,Customer 13,Pune,Sports,Cricket Bat,5,1799.0,8995.0,2293.06
+SO5124,2026-05-04,CUST059,Customer 59,Hyderabad,Apparel,Running Shoes,3,2499.0,7497.0,2390.07
+SO5340,2026-05-05,CUST009,Customer 9,Delhi,Beauty,Body Lotion,2,449.0,898.0,330.31
+SO5327,2026-05-06,CUST046,Customer 46,Hyderabad,Sports,Football,3,699.0,2097.0,596.28
+SO5205,2026-05-06,CUST040,Customer 40,Chennai,Sports,Dumbbell Set,1,2199.0,2199.0,634.44
+SO5238,2026-05-06,CUST046,Customer 46,Hyderabad,Home & Kitchen,Mixer Grinder,1,2999.0,2999.0,545.65
+SO5408,2026-05-06,CUST037,Customer 37,Bangalore,Electronics,Power Bank,2,999.0,1998.0,281.45
+SO5305,2026-05-06,CUST048,Customer 48,Hyderabad,Home & Kitchen,Mixer Grinder,2,2999.0,5998.0,1428.05
+SO5368,2026-05-07,CUST024,Customer 24,Hyderabad,Apparel,Formal Shirt,2,899.0,1798.0,687.61
+SO5208,2026-05-07,CUST051,Customer 51,Pune,Electronics,Smartwatch,1,3499.0,3499.0,675.59
+SO5352,2026-05-08,CUST025,Customer 25,Pune,Apparel,Formal Shirt,1,899.0,899.0,340.29
+SO5399,2026-05-08,CUST041,Customer 41,Chennai,Beauty,Sunscreen SPF50,2,549.0,1098.0,461.24
+SO5355,2026-05-09,CUST019,Customer 19,Hyderabad,Sports,Resistance Bands,2,399.0,798.0,196.03
+SO5387,2026-05-09,CUST023,Customer 23,Pune,Beauty,Lip Balm Set,4,349.0,1396.0,534.06
+SO5026,2026-05-09,CUST004,Customer 4,Delhi,Home & Kitchen,Non-Stick Pan,2,699.0,1398.0,339.45
+SO5011,2026-05-10,CUST033,Customer 33,Mumbai,Electronics,Bluetooth Speaker,3,1499.0,4497.0,636.99
+SO5175,2026-05-11,CUST042,Customer 42,Bangalore,Beauty,Face Serum,2,799.0,1598.0,657.76
+SO5230,2026-05-11,CUST022,Customer 22,Pune,Home & Kitchen,LED Desk Lamp,2,899.0,1798.0,414.42
+SO5138,2026-05-12,CUST029,Customer 29,Delhi,Electronics,Power Bank,3,999.0,2997.0,588.14
+SO5334,2026-05-12,CUST037,Customer 37,Bangalore,Home & Kitchen,Mixer Grinder,1,2999.0,2999.0,567.67
+SO5154,2026-05-12,CUST027,Customer 27,Delhi,Beauty,Lip Balm Set,1,349.0,349.0,139.31
+SO5213,2026-05-13,CUST023,Customer 23,Pune,Home & Kitchen,Electric Kettle,4,1199.0,4796.0,1113.42
+SO5182,2026-05-13,CUST060,Customer 60,Pune,Home & Kitchen,LED Desk Lamp,1,899.0,899.0,169.98
+SO5204,2026-05-13,CUST048,Customer 48,Hyderabad,Electronics,Wireless Earbuds,1,1999.0,1999.0,423.56
+SO5087,2026-05-14,CUST051,Customer 51,Pune,Beauty,Body Lotion,2,449.0,898.0,375.69
+SO5190,2026-05-15,CUST024,Customer 24,Hyderabad,Electronics,Laptop Stand,1,799.0,799.0,127.32
+SO5177,2026-05-15,CUST050,Customer 50,Chennai,Electronics,Laptop Stand,2,799.0,1598.0,312.05
+SO5270,2026-05-15,CUST042,Customer 42,Bangalore,Electronics,Bluetooth Speaker,2,1499.0,2998.0,490.14
+SO5114,2026-05-16,CUST028,Customer 28,Delhi,Home & Kitchen,Mixer Grinder,1,2999.0,2999.0,733.7
+SO5242,2026-05-16,CUST004,Customer 4,Delhi,Apparel,Denim Jacket,2,1999.0,3998.0,1544.48
+SO5320,2026-05-18,CUST007,Customer 7,Bangalore,Electronics,Laptop Stand,3,799.0,2397.0,383.57
+SO5328,2026-05-18,CUST003,Customer 3,Hyderabad,Apparel,Running Shoes,1,2499.0,2499.0,896.99
+SO5273,2026-05-18,CUST055,Customer 55,Mumbai,Electronics,Power Bank,1,999.0,999.0,209.16
+SO5129,2026-05-18,CUST008,Customer 8,Bangalore,Home & Kitchen,Storage Containers,1,449.0,449.0,81.07
+SO5043,2026-05-18,CUST044,Customer 44,Chennai,Beauty,Lip Balm Set,5,349.0,1745.0,633.0
+SO5407,2026-05-19,CUST047,Customer 47,Mumbai,Sports,Resistance Bands,4,399.0,1596.0,432.73
+SO5123,2026-05-19,CUST012,Customer 12,Delhi,Home & Kitchen,Storage Containers,1,449.0,449.0,92.24
+SO5060,2026-05-19,CUST027,Customer 27,Delhi,Apparel,Cotton T-Shirt,1,499.0,499.0,167.68
+SO5239,2026-05-20,CUST008,Customer 8,Bangalore,Home & Kitchen,Mixer Grinder,2,2999.0,5998.0,1389.36
+SO5062,2026-05-20,CUST035,Customer 35,Chennai,Sports,Football,3,699.0,2097.0,548.8
+SO5247,2026-05-20,CUST030,Customer 30,Pune,Home & Kitchen,Mixer Grinder,5,2999.0,14995.0,3212.75
+SO5386,2026-05-20,CUST041,Customer 41,Chennai,Beauty,Sunscreen SPF50,5,549.0,2745.0,1164.64
+SO5022,2026-05-21,CUST052,Customer 52,Chennai,Electronics,Power Bank,4,999.0,3996.0,604.03
+SO5014,2026-05-21,CUST009,Customer 9,Delhi,Beauty,Sunscreen SPF50,2,549.0,1098.0,413.93
+SO5049,2026-05-21,CUST037,Customer 37,Bangalore,Apparel,Winter Hoodie,1,1599.0,1599.0,565.63
+SO5256,2026-05-21,CUST008,Customer 8,Bangalore,Electronics,Laptop Stand,1,799.0,799.0,147.45
+SO5288,2026-05-22,CUST026,Customer 26,Bangalore,Electronics,Wireless Earbuds,1,1999.0,1999.0,366.64
+SO5033,2026-05-22,CUST008,Customer 8,Bangalore,Apparel,Running Shoes,4,2499.0,9996.0,3150.78
+SO5418,2026-05-22,CUST025,Customer 25,Pune,Electronics,Wireless Earbuds,2,1999.0,3998.0,664.84
+SO5149,2026-05-23,CUST040,Customer 40,Chennai,Beauty,Body Lotion,2,449.0,898.0,326.98
+SO5227,2026-05-23,CUST051,Customer 51,Pune,Sports,Cricket Bat,5,1799.0,8995.0,2858.98
+SO5241,2026-05-24,CUST053,Customer 53,Hyderabad,Apparel,Denim Jacket,2,1999.0,3998.0,1540.18
+SO5317,2026-05-24,CUST036,Customer 36,Hyderabad,Beauty,Sunscreen SPF50,1,549.0,549.0,215.6
+SO5396,2026-05-24,CUST042,Customer 42,Bangalore,Sports,Football,1,699.0,699.0,219.81
+SO5278,2026-05-25,CUST021,Customer 21,Bangalore,Apparel,Running Shoes,1,2499.0,2499.0,904.63
+SO5030,2026-05-25,CUST030,Customer 30,Pune,Electronics,Wireless Earbuds,2,1999.0,3998.0,574.58
+SO5290,2026-05-26,CUST058,Customer 58,Mumbai,Apparel,Denim Jacket,4,1999.0,7996.0,2856.7
+SO5353,2026-05-26,CUST009,Customer 9,Delhi,Home & Kitchen,Mixer Grinder,1,2999.0,2999.0,697.85
+SO5013,2026-05-26,CUST016,Customer 16,Mumbai,Home & Kitchen,Mixer Grinder,1,2999.0,2999.0,739.54
+SO5398,2026-05-26,CUST055,Customer 55,Mumbai,Beauty,Lip Balm Set,5,349.0,1745.0,688.09
+SO5225,2026-05-26,CUST003,Customer 3,Hyderabad,Sports,Cricket Bat,1,1799.0,1799.0,469.93
+SO5415,2026-05-27,CUST037,Customer 37,Bangalore,Electronics,Laptop Stand,4,799.0,3196.0,608.99
+SO5180,2026-05-27,CUST024,Customer 24,Hyderabad,Sports,Dumbbell Set,2,2199.0,4398.0,1103.91
+SO5403,2026-05-28,CUST007,Customer 7,Bangalore,Beauty,Lip Balm Set,3,349.0,1047.0,419.24
+SO5361,2026-05-28,CUST017,Customer 17,Hyderabad,Beauty,Face Serum,3,799.0,2397.0,937.36
+SO5001,2026-05-28,CUST057,Customer 57,Hyderabad,Home & Kitchen,LED Desk Lamp,4,899.0,3596.0,755.03
+SO5045,2026-05-28,CUST008,Customer 8,Bangalore,Beauty,Body Lotion,1,449.0,449.0,170.94
+SO5147,2026-05-28,CUST020,Customer 20,Bangalore,Home & Kitchen,LED Desk Lamp,1,899.0,899.0,205.66
+SO5210,2026-05-28,CUST050,Customer 50,Chennai,Beauty,Lip Balm Set,1,349.0,349.0,130.13
+SO5053,2026-05-28,CUST027,Customer 27,Delhi,Electronics,Power Bank,4,999.0,3996.0,859.78
+SO5232,2026-05-29,CUST017,Customer 17,Hyderabad,Beauty,Lip Balm Set,5,349.0,1745.0,698.37
+SO5122,2026-05-29,CUST051,Customer 51,Pune,Electronics,Bluetooth Speaker,1,1499.0,1499.0,317.32
+SO5037,2026-05-30,CUST003,Customer 3,Hyderabad,Apparel,Winter Hoodie,3,1599.0,4797.0,1603.97
+SO5413,2026-05-31,CUST027,Customer 27,Delhi,Home & Kitchen,LED Desk Lamp,5,899.0,4495.0,1150.94
+SO5344,2026-06-01,CUST031,Customer 31,Mumbai,Electronics,Smartwatch,1,3499.0,3499.0,611.3
+SO5074,2026-06-01,CUST028,Customer 28,Delhi,Sports,Football,3,699.0,2097.0,640.08
+SO5294,2026-06-02,CUST039,Customer 39,Mumbai,Electronics,Bluetooth Speaker,3,1499.0,4497.0,759.16
+SO5135,2026-06-02,CUST050,Customer 50,Chennai,Apparel,Running Shoes,1,2499.0,2499.0,963.2
+SO5044,2026-06-02,CUST017,Customer 17,Hyderabad,Apparel,Winter Hoodie,1,1599.0,1599.0,612.01
+SO5417,2026-06-02,CUST053,Customer 53,Hyderabad,Sports,Dumbbell Set,2,2199.0,4398.0,1158.68
+SO5255,2026-06-02,CUST049,Customer 49,Chennai,Beauty,Sunscreen SPF50,1,549.0,549.0,205.08
+SO5215,2026-06-04,CUST011,Customer 11,Delhi,Beauty,Sunscreen SPF50,2,549.0,1098.0,457.84
+SO5350,2026-06-05,CUST039,Customer 39,Mumbai,Apparel,Winter Hoodie,2,1599.0,3198.0,1151.5
+SO5254,2026-06-05,CUST030,Customer 30,Pune,Sports,Dumbbell Set,3,2199.0,6597.0,1750.54
+SO5170,2026-06-06,CUST029,Customer 29,Delhi,Apparel,Formal Shirt,2,899.0,1798.0,642.37
+SO5393,2026-06-07,CUST001,Customer 1,Delhi,Beauty,Lip Balm Set,1,349.0,349.0,136.03
+SO5265,2026-06-07,CUST052,Customer 52,Chennai,Electronics,Wireless Earbuds,2,1999.0,3998.0,840.34
+SO5384,2026-06-07,CUST003,Customer 3,Hyderabad,Sports,Dumbbell Set,2,2199.0,4398.0,1364.25
+SO5189,2026-06-07,CUST019,Customer 19,Hyderabad,Apparel,Denim Jacket,1,1999.0,1999.0,704.39
+SO5214,2026-06-07,CUST009,Customer 9,Delhi,Beauty,Hair Dryer,2,1299.0,2598.0,981.89
+SO5115,2026-06-08,CUST040,Customer 40,Chennai,Apparel,Cotton T-Shirt,4,499.0,1996.0,719.9
+SO5226,2026-06-09,CUST049,Customer 49,Chennai,Beauty,Lip Balm Set,2,349.0,698.0,264.9
+SO5091,2026-06-10,CUST060,Customer 60,Pune,Electronics,Smartwatch,1,3499.0,3499.0,523.34
+SO5101,2026-06-11,CUST008,Customer 8,Bangalore,Sports,Football,1,699.0,699.0,169.52
+SO5336,2026-06-11,CUST032,Customer 32,Bangalore,Apparel,Formal Shirt,1,899.0,899.0,281.62
+SO5332,2026-06-11,CUST056,Customer 56,Pune,Beauty,Hair Dryer,3,1299.0,3897.0,1639.19
+SO5171,2026-06-11,CUST044,Customer 44,Chennai,Sports,Cricket Bat,2,1799.0,3598.0,1058.55
+SO5357,2026-06-12,CUST021,Customer 21,Bangalore,Apparel,Winter Hoodie,1,1599.0,1599.0,499.08
+SO5338,2026-06-12,CUST047,Customer 47,Mumbai,Electronics,Wireless Earbuds,5,1999.0,9995.0,1961.94
+SO5151,2026-06-12,CUST005,Customer 5,Chennai,Beauty,Lip Balm Set,1,349.0,349.0,151.0
+SO5051,2026-06-12,CUST019,Customer 19,Hyderabad,Apparel,Cotton T-Shirt,2,499.0,998.0,386.79
+SO5004,2026-06-13,CUST030,Customer 30,Pune,Apparel,Denim Jacket,1,1999.0,1999.0,715.43
+SO5010,2026-06-14,CUST049,Customer 49,Chennai,Electronics,Laptop Stand,1,799.0,799.0,157.12
+SO5133,2026-06-14,CUST006,Customer 6,Bangalore,Electronics,Power Bank,2,999.0,1998.0,298.88
+SO5381,2026-06-15,CUST005,Customer 5,Chennai,Electronics,Wireless Earbuds,1,1999.0,1999.0,298.76
+SO5132,2026-06-15,CUST035,Customer 35,Chennai,Electronics,Bluetooth Speaker,4,1499.0,5996.0,945.98
+SO5029,2026-06-15,CUST026,Customer 26,Bangalore,Apparel,Running Shoes,1,2499.0,2499.0,893.13
+SO5162,2026-06-15,CUST023,Customer 23,Pune,Apparel,Running Shoes,3,2499.0,7497.0,2703.3
+SO5195,2026-06-15,CUST017,Customer 17,Hyderabad,Beauty,Lip Balm Set,1,349.0,349.0,135.11
+SO5067,2026-06-16,CUST015,Customer 15,Pune,Electronics,Bluetooth Speaker,2,1499.0,2998.0,453.52
+SO5128,2026-06-16,CUST059,Customer 59,Hyderabad,Electronics,Power Bank,3,999.0,2997.0,625.95
+SO5168,2026-06-16,CUST059,Customer 59,Hyderabad,Electronics,Power Bank,3,999.0,2997.0,464.3
+SO5108,2026-06-16,CUST043,Customer 43,Bangalore,Sports,Football,3,699.0,2097.0,630.03
+SO5163,2026-06-17,CUST010,Customer 10,Hyderabad,Apparel,Winter Hoodie,3,1599.0,4797.0,1730.19
+SO5121,2026-06-18,CUST017,Customer 17,Hyderabad,Apparel,Winter Hoodie,2,1599.0,3198.0,1197.96
+SO5172,2026-06-18,CUST017,Customer 17,Hyderabad,Sports,Cricket Bat,3,1799.0,5397.0,1302.44
+SO5099,2026-06-18,CUST053,Customer 53,Hyderabad,Sports,Resistance Bands,5,399.0,1995.0,482.86
+SO5038,2026-06-20,CUST014,Customer 14,Hyderabad,Electronics,Bluetooth Speaker,2,1499.0,2998.0,443.15
+SO5252,2026-06-20,CUST045,Customer 45,Hyderabad,Home & Kitchen,Mixer Grinder,1,2999.0,2999.0,632.21
+SO5046,2026-06-21,CUST044,Customer 44,Chennai,Beauty,Body Lotion,3,449.0,1347.0,556.31
+SO5018,2026-06-21,CUST033,Customer 33,Mumbai,Home & Kitchen,Non-Stick Pan,1,699.0,699.0,155.16
+SO5268,2026-06-22,CUST037,Customer 37,Bangalore,Beauty,Hair Dryer,2,1299.0,2598.0,1081.28
+SO5095,2026-06-22,CUST038,Customer 38,Delhi,Apparel,Winter Hoodie,5,1599.0,7995.0,2971.56
+SO5153,2026-06-22,CUST049,Customer 49,Chennai,Apparel,Denim Jacket,2,1999.0,3998.0,1285.72
+SO5322,2026-06-22,CUST040,Customer 40,Chennai,Home & Kitchen,Storage Containers,1,449.0,449.0,106.49
+SO5311,2026-06-23,CUST037,Customer 37,Bangalore,Beauty,Face Serum,5,799.0,3995.0,1578.5
+SO5063,2026-06-23,CUST025,Customer 25,Pune,Sports,Yoga Mat,1,599.0,599.0,183.47
+SO5201,2026-06-23,CUST010,Customer 10,Hyderabad,Apparel,Cotton T-Shirt,3,499.0,1497.0,540.96
+SO5164,2026-06-24,CUST049,Customer 49,Chennai,Sports,Resistance Bands,2,399.0,798.0,225.72
+SO5071,2026-06-25,CUST045,Customer 45,Hyderabad,Apparel,Cotton T-Shirt,3,499.0,1497.0,556.55
+SO5280,2026-06-25,CUST036,Customer 36,Hyderabad,Apparel,Formal Shirt,2,899.0,1798.0,671.85
+SO5348,2026-06-25,CUST059,Customer 59,Hyderabad,Apparel,Denim Jacket,1,1999.0,1999.0,626.94
+SO5397,2026-06-26,CUST025,Customer 25,Pune,Beauty,Sunscreen SPF50,1,549.0,549.0,235.34
+SO5081,2026-06-26,CUST048,Customer 48,Hyderabad,Home & Kitchen,Non-Stick Pan,2,699.0,1398.0,348.17
+SO5304,2026-06-27,CUST020,Customer 20,Bangalore,Beauty,Sunscreen SPF50,1,549.0,549.0,225.64
+SO5309,2026-06-27,CUST035,Customer 35,Chennai,Beauty,Lip Balm Set,2,349.0,698.0,295.68
+SO5337,2026-06-27,CUST033,Customer 33,Mumbai,Electronics,Power Bank,3,999.0,2997.0,624.69
+SO5401,2026-06-27,CUST017,Customer 17,Hyderabad,Sports,Yoga Mat,1,599.0,599.0,148.7
+SO5285,2026-06-28,CUST019,Customer 19,Hyderabad,Home & Kitchen,LED Desk Lamp,1,899.0,899.0,203.41
+SO5287,2026-06-28,CUST037,Customer 37,Bangalore,Sports,Football,1,699.0,699.0,193.8
+SO5207,2026-06-29,CUST055,Customer 55,Mumbai,Home & Kitchen,Mixer Grinder,1,2999.0,2999.0,564.17
+SO5359,2026-06-29,CUST001,Customer 1,Delhi,Apparel,Cotton T-Shirt,3,499.0,1497.0,576.67

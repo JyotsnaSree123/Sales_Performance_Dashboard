@@ -1,0 +1,427 @@
+OrderID,OrderDate_raw,CustomerID,CustomerName,Region_raw,ProductCategory,Product,Quantity,UnitPrice,Sales_raw,Profit_raw
+SO5001,"May 28, 2026",CUST057,Customer 57,  hyderabad ,Home & Kitchen,LED Desk Lamp,4,899,"₹3,596",₹755.03
+SO5002,26/01/26,CUST055,Customer 55,  mumbai ,Home & Kitchen,Non-Stick Pan,1,699,₹699,₹178.98
+SO5003,"March 10, 2026",CUST023,Customer 23,  Pune ,Apparel,Running Shoes,1,2499,"₹2,499",₹921.03
+SO5004,"June 13, 2026",CUST030,Customer 30,  Pune ,Apparel,Denim Jacket,1,1999,"₹1,999",₹715.43
+SO5005,22/03/26,CUST053,Customer 53,  Hyd ,Electronics,Smartwatch,1,3499,"₹3,499",₹533.53
+SO5006,12-04-2026,CUST014,Customer 14,Hyd,Beauty,Hair Dryer,2,1299,"₹2,598",₹967.70
+SO5007,20/04/26,CUST017,Customer 17,  Hyd ,Beauty,Body Lotion,3,449,"₹1,347",₹491.18
+SO5008,"January 29, 2026",CUST006,Customer 6,  Bangalore ,Beauty,Lip Balm Set,3,349,"₹1,047",₹449.47
+SO5009,"April 30, 2026",CUST025,Customer 25,pune,Beauty,Face Serum,1,799,₹799,₹326.06
+SO5010,14-06-2026,CUST049,Customer 49,chennai,Electronics,Laptop Stand,1,799,₹799,₹157.12
+SO5011,"May 10, 2026",CUST033,Customer 33,  Mumbai ,Electronics,Bluetooth Speaker,3,1499,"₹4,497",₹636.99
+SO5012,"February 11, 2026",CUST010,Customer 10,Hyderabad,Beauty,Sunscreen SPF50,1,549,₹549,₹240.24
+SO5013,26-05-2026,CUST016,Customer 16,  Mumbai ,Home & Kitchen,Mixer Grinder,1,2999,"₹2,999",₹739.54
+SO5014,21/05/26,CUST009,Customer 9,  Delhi ,Beauty,Sunscreen SPF50,2,549,"₹1,098",₹413.93
+SO5015,21/02/26,CUST049,Customer 49,  CHENNAI ,Apparel,Winter Hoodie,3,1599,"₹4,797","₹1,556.85"
+SO5016,31-01-2026,CUST058,Customer 58,Mumbai,Home & Kitchen,Storage Containers,2,449,₹898,₹174.82
+SO5017,19-01-2026,CUST038,Customer 38,Delhi,Beauty,Sunscreen SPF50,1,549,₹549,₹211.00
+SO5018,21-06-2026,CUST033,Customer 33,  mumbai ,Home & Kitchen,Non-Stick Pan,1,699,₹699,₹155.16
+SO5019,02-05-2026,CUST031,Customer 31,  mumbai ,Beauty,Body Lotion,1,449,₹449,₹177.16
+SO5020,14-01-2026,CUST027,Customer 27,Delhi,Home & Kitchen,Storage Containers,2,449,₹898,₹182.56
+SO5021,25/04/26,CUST013,Customer 13,Pune,Electronics,Smartwatch,1,3499,"₹3,499",₹661.13
+SO5022,21-05-2026,CUST052,Customer 52,  Chennai ,Electronics,Power Bank,4,999,"₹3,996",₹604.03
+SO5023,02/03/26,CUST060,Customer 60,Pune,Electronics,Wireless Earbuds,3,1999,"₹5,997",₹979.74
+SO5024,10/04/26,CUST011,Customer 11,  delhi ,Sports,Yoga Mat,1,599,₹599,₹161.32
+SO5025,"February 25, 2026",CUST010,Customer 10,Hyderabad,Beauty,Lip Balm Set,1,349,₹349,₹138.37
+SO5026,09-05-2026,CUST004,Customer 4,Delhi,Home & Kitchen,Non-Stick Pan,2,699,"₹1,398",₹339.45
+SO5027,02-03-2026,CUST039,Customer 39,  mumbai ,Apparel,Cotton T-Shirt,1,499,₹499,₹162.66
+SO5028,18/04/26,CUST003,Customer 3,  HYDERABAD ,Beauty,Body Lotion,2,449,₹898,₹360.22
+SO5029,15/06/26,CUST026,Customer 26,  bangalore ,Apparel,Running Shoes,1,2499,"₹2,499",₹893.13
+SO5030,25-05-2026,CUST030,Customer 30,  Pune ,Electronics,Wireless Earbuds,2,1999,"₹3,998",₹574.58
+SO5031,04/03/26,CUST057,Customer 57,  HYDERABAD ,Apparel,Running Shoes,1,2499,"₹2,499",₹896.15
+SO5032,"January 03, 2026",CUST052,Customer 52,  CHENNAI ,Home & Kitchen,LED Desk Lamp,2,899,"₹1,798",₹348.17
+SO5033,22/05/26,CUST008,Customer 8,Bangalore,Apparel,Running Shoes,4,2499,"₹9,996","₹3,150.78"
+SO5034,09/03/26,CUST044,Customer 44,  CHENNAI ,Home & Kitchen,Electric Kettle,2,1199,"₹2,398",₹613.67
+SO5035,12-03-2026,CUST041,Customer 41,Chennai,Electronics,Wireless Earbuds,1,1999,"₹1,999",₹434.28
+SO5036,20-04-2026,CUST048,Customer 48,  Hyderabad ,Home & Kitchen,Electric Kettle,1,1199,"₹1,199",₹293.36
+SO5037,30/05/26,CUST003,Customer 3,hyderabad,Apparel,Winter Hoodie,3,1599,"₹4,797","₹1,603.97"
+SO5038,20/06/26,CUST014,Customer 14,  Hyderabad ,Electronics,Bluetooth Speaker,2,1499,"₹2,998",₹443.15
+SO5039,02-03-2026,CUST048,Customer 48,hyderabad,Sports,Resistance Bands,1,399,₹399,₹117.60
+SO5040,05-03-2026,CUST052,Customer 52,chennai,Home & Kitchen,Storage Containers,2,449,₹898,₹193.26
+SO5041,28/04/26,CUST015,Customer 15,  pune ,Electronics,Power Bank,1,999,₹999,₹149.61
+SO5042,26-03-2026,CUST043,Customer 43,bangalore,Apparel,Cotton T-Shirt,1,499,₹499,₹174.46
+SO5043,18-05-2026,CUST044,Customer 44,  chennai ,Beauty,Lip Balm Set,5,349,"₹1,745",₹633.00
+SO5044,02/06/26,CUST017,Customer 17,Hyd,Apparel,Winter Hoodie,1,1599,"₹1,599",₹612.01
+SO5045,28/05/26,CUST008,Customer 8,Bangalore,Beauty,Body Lotion,1,449,₹449,₹170.94
+SO5046,21/06/26,CUST044,Customer 44,  Chennai ,Beauty,Body Lotion,3,449,"₹1,347",₹556.31
+SO5047,01/02/26,CUST021,Customer 21,  BANGALORE ,Home & Kitchen,LED Desk Lamp,2,899,"₹1,798",₹368.48
+SO5048,02/02/26,CUST045,Customer 45,hyderabad,Home & Kitchen,Storage Containers,1,449,₹449,₹99.50
+SO5049,21/05/26,CUST037,Customer 37,Bangalore,Apparel,Winter Hoodie,1,1599,"₹1,599",₹565.63
+SO5050,"April 24, 2026",CUST042,Customer 42,bangalore,Beauty,Body Lotion,1,449,₹449,₹168.28
+SO5051,12-06-2026,CUST019,Customer 19,  HYDERABAD ,Apparel,Cotton T-Shirt,2,499,₹998,₹386.79
+SO5052,07-01-2026,CUST052,Customer 52,  Chennai ,Home & Kitchen,Electric Kettle,1,1199,"₹1,199",₹290.17
+SO5053,"May 28, 2026",CUST027,Customer 27,Delhi,Electronics,Power Bank,4,999,"₹3,996",₹859.78
+SO5054,28-01-2026,CUST042,Customer 42,  bangalore ,Apparel,Denim Jacket,2,1999,"₹3,998","₹1,525.58"
+SO5055,01-02-2026,CUST004,Customer 4,  delhi ,Beauty,Lip Balm Set,2,349,₹698,₹284.67
+SO5056,"April 24, 2026",CUST021,Customer 21,BANGALORE,Beauty,Body Lotion,5,449,"₹2,245",₹973.77
+SO5057,02/05/26,CUST058,Customer 58,  mumbai ,Beauty,Lip Balm Set,1,349,₹349,₹128.11
+SO5058,12-03-2026,CUST032,Customer 32,bangalore,Home & Kitchen,LED Desk Lamp,2,899,"₹1,798",₹351.83
+SO5059,05-02-2026,CUST058,Customer 58,Mumbai,Home & Kitchen,Mixer Grinder,2,2999,"₹5,998","₹1,101.34"
+SO5060,19/05/26,CUST027,Customer 27,  delhi ,Apparel,Cotton T-Shirt,1,499,₹499,₹167.68
+SO5061,28/05/26,,Customer 45,Hyd,Sports,Resistance Bands,1,399,₹399,₹108.17
+SO5062,20-05-2026,CUST035,Customer 35,CHENNAI,Sports,Football,3,699,"₹2,097",₹548.80
+SO5063,"June 23, 2026",CUST025,Customer 25,pune,Sports,Yoga Mat,1,599,₹599,₹183.47
+SO5064,"April 11, 2026",CUST035,Customer 35,CHENNAI,Apparel,Winter Hoodie,1,1599,"₹1,599",₹541.33
+SO5065,13/01/26,CUST056,Customer 56,pune,Sports,Dumbbell Set,2,2199,"₹4,398","₹1,154.36"
+SO5066,18-04-2026,CUST018,Customer 18,  HYDERABAD ,Home & Kitchen,Storage Containers,3,449,"₹1,347",₹300.94
+SO5067,16-06-2026,CUST015,Customer 15,Pune,Electronics,Bluetooth Speaker,2,1499,"₹2,998",₹453.52
+SO5068,"May 02, 2026",CUST010,Customer 10,Hyderabad,Electronics,Laptop Stand,1,799,₹799,₹163.14
+SO5069,30/01/26,CUST011,Customer 11,Delhi,Home & Kitchen,Mixer Grinder,2,2999,"₹5,998","₹1,115.41"
+SO5070,"April 07, 2026",CUST044,Customer 44,  chennai ,Home & Kitchen,LED Desk Lamp,4,899,"₹3,596",₹931.19
+SO5071,"June 25, 2026",CUST045,Customer 45,Hyderabad,Apparel,Cotton T-Shirt,3,499,"₹1,497",₹556.55
+SO5072,29/03/26,CUST005,Customer 5,Chennai,Sports,Cricket Bat,2,1799,"₹3,598",₹920.72
+SO5073,"February 15, 2026",CUST046,Customer 46,  HYDERABAD ,Home & Kitchen,Storage Containers,1,449,₹449,₹81.02
+SO5074,01/06/26,CUST028,Customer 28,  delhi ,Sports,Football,3,699,"₹2,097",₹640.08
+SO5075,29/04/26,CUST057,Customer 57,  Hyd ,Electronics,Bluetooth Speaker,2,1499,"₹2,998",₹589.25
+SO5076,08/03/26,CUST014,Customer 14,  HYDERABAD ,Apparel,Formal Shirt,1,899,₹899,₹331.12
+SO5077,18-02-2026,CUST001,Customer 1,Delhi,Home & Kitchen,LED Desk Lamp,2,899,"₹1,798",₹434.58
+SO5078,25-04-2026,CUST042,Customer 42,Bangalore,Apparel,Formal Shirt,3,899,"₹2,697",₹852.05
+SO5079,"May 02, 2026",CUST043,Customer 43,  BANGALORE ,Apparel,Running Shoes,2,2499,"₹4,998","₹1,692.71"
+SO5080,11/03/26,CUST023,Customer 23,  pune ,Beauty,Hair Dryer,3,1299,"₹3,897","₹1,439.04"
+SO5081,26-06-2026,CUST048,Customer 48,hyderabad,Home & Kitchen,Non-Stick Pan,2,699,"₹1,398",₹348.17
+SO5082,26/01/26,CUST039,Customer 39,Mumbai,Beauty,Body Lotion,1,449,₹449,₹184.03
+SO5083,"January 14, 2026",CUST009,Customer 9,  delhi ,Electronics,Laptop Stand,1,799,₹799,₹133.01
+SO5084,14/03/26,CUST056,Customer 56,pune,Sports,Yoga Mat,1,599,₹599,₹146.81
+SO5085,17/01/26,CUST056,Customer 56,  pune ,Electronics,Bluetooth Speaker,2,1499,"₹2,998",₹494.31
+SO5086,19-03-2026,CUST010,Customer 10,  Hyderabad ,Electronics,Smartwatch,3,3499,"₹10,497","₹1,742.66"
+SO5087,14/05/26,CUST051,Customer 51,pune,Beauty,Body Lotion,2,449,₹898,₹375.69
+SO5088,"January 16, 2026",CUST020,Customer 20,  BANGALORE ,Beauty,Lip Balm Set,2,349,₹698,₹286.88
+SO5089,"March 03, 2026",CUST043,Customer 43,Bangalore,Apparel,Running Shoes,1,2499,"₹2,499",₹952.06
+SO5090,"March 01, 2026",CUST031,Customer 31,  mumbai ,Sports,Resistance Bands,1,399,₹399,₹110.83
+SO5091,10/06/26,CUST060,Customer 60,Pune,Electronics,Smartwatch,1,3499,"₹3,499",₹523.34
+SO5092,16/01/26,CUST053,Customer 53,  hyderabad ,Apparel,Running Shoes,1,2499,"₹2,499",₹917.28
+SO5093,19/03/26,CUST008,Customer 8,  BANGALORE ,Home & Kitchen,Storage Containers,2,449,₹898,₹216.29
+SO5094,21/04/26,CUST006,Customer 6,BANGALORE,Sports,Football,2,699,"₹1,398",₹398.29
+SO5095,"June 22, 2026",CUST038,Customer 38,  delhi ,Apparel,Winter Hoodie,5,1599,"₹7,995","₹2,971.56"
+SO5096,"March 13, 2026",CUST042,Customer 42,  Bangalore ,Sports,Resistance Bands,1,399,₹399,₹111.52
+SO5097,24-03-2026,CUST023,Customer 23,  Pune ,Electronics,Power Bank,1,999,₹999,₹181.64
+SO5098,10-01-2026,CUST053,Customer 53,Hyd,Home & Kitchen,Storage Containers,3,449,"₹1,347",₹288.53
+SO5099,18/06/26,CUST053,Customer 53,  Hyd ,Sports,Resistance Bands,5,399,"₹1,995",₹482.86
+SO5100,14/01/26,CUST041,Customer 41,  Chennai ,Beauty,Lip Balm Set,1,349,₹349,₹128.65
+SO5101,11-06-2026,CUST008,Customer 8,BANGALORE,Sports,Football,1,699,₹699,₹169.52
+SO5102,30-01-2026,CUST027,Customer 27,delhi,Electronics,Laptop Stand,1,799,₹799,₹152.54
+SO5103,04-05-2026,CUST046,Customer 46,Hyd,Home & Kitchen,LED Desk Lamp,1,899,₹899,₹184.43
+SO5104,04/02/26,CUST033,Customer 33,  Mumbai ,Apparel,Winter Hoodie,3,1599,"₹4,797","₹1,682.24"
+SO5105,"March 14, 2026",CUST018,Customer 18,  HYDERABAD ,Home & Kitchen,LED Desk Lamp,3,899,"₹2,697",₹681.28
+SO5106,"March 27, 2026",CUST035,Customer 35,  CHENNAI ,Apparel,Formal Shirt,2,899,"₹1,798",₹593.24
+SO5107,16/04/26,CUST037,Customer 37,  Bangalore ,Apparel,Denim Jacket,1,1999,"₹1,999",₹685.32
+SO5108,16/06/26,CUST043,Customer 43,Bangalore,Sports,Football,3,699,"₹2,097",₹630.03
+SO5109,"April 23, 2026",CUST056,Customer 56,Pune,Beauty,Hair Dryer,1,1299,"₹1,299",₹491.42
+SO5110,09/02/26,CUST056,Customer 56,Pune,Apparel,Formal Shirt,2,899,"₹1,798",₹568.45
+SO5111,"March 26, 2026",CUST042,Customer 42,BANGALORE,Beauty,Lip Balm Set,1,349,₹349,₹133.73
+SO5112,02-03-2026,CUST003,Customer 3,HYDERABAD,Sports,Resistance Bands,2,399,₹798,₹201.81
+SO5113,18-03-2026,CUST029,Customer 29,Delhi,Electronics,Wireless Earbuds,1,1999,"₹1,999",₹428.54
+SO5114,"May 16, 2026",CUST028,Customer 28,delhi,Home & Kitchen,Mixer Grinder,1,2999,"₹2,999",₹733.70
+SO5115,08-06-2026,CUST040,Customer 40,  CHENNAI ,Apparel,Cotton T-Shirt,4,499,"₹1,996",₹719.90
+SO5116,07-03-2026,CUST041,Customer 41,CHENNAI,Apparel,Formal Shirt,1,899,₹899,₹341.37
+SO5117,"March 30, 2026",CUST011,Customer 11,  delhi ,Home & Kitchen,LED Desk Lamp,1,899,₹899,₹219.62
+SO5118,04-05-2026,CUST013,Customer 13,Pune,Sports,Cricket Bat,5,1799,"₹8,995","₹2,293.06"
+SO5119,18/06/26,,Customer 2,  Hyd ,Home & Kitchen,Mixer Grinder,5,2999,"₹14,995","₹3,769.81"
+SO5120,"March 15, 2026",CUST048,Customer 48,hyderabad,Electronics,Laptop Stand,2,799,"₹1,598",₹292.67
+SO5121,"June 18, 2026",CUST017,Customer 17,  hyderabad ,Apparel,Winter Hoodie,2,1599,"₹3,198","₹1,197.96"
+SO5122,"May 29, 2026",CUST051,Customer 51,  pune ,Electronics,Bluetooth Speaker,1,1499,"₹1,499",₹317.32
+SO5123,"May 19, 2026",CUST012,Customer 12,delhi,Home & Kitchen,Storage Containers,1,449,₹449,₹92.24
+SO5124,"May 04, 2026",CUST059,Customer 59,  HYDERABAD ,Apparel,Running Shoes,3,2499,"₹7,497","₹2,390.07"
+SO5125,"February 27, 2026",CUST010,Customer 10,  Hyd ,Sports,Yoga Mat,3,599,"₹1,797",₹464.05
+SO5126,"April 05, 2026",CUST035,Customer 35,  CHENNAI ,Electronics,Bluetooth Speaker,1,1499,"₹1,499",₹261.08
+SO5127,"January 07, 2026",CUST044,Customer 44,  CHENNAI ,Home & Kitchen,Non-Stick Pan,1,699,₹699,₹171.56
+SO5128,16-06-2026,CUST059,Customer 59,  Hyd ,Electronics,Power Bank,3,999,"₹2,997",₹625.95
+SO5129,18/05/26,CUST008,Customer 8,  Bangalore ,Home & Kitchen,Storage Containers,1,449,₹449,₹81.07
+SO5130,"February 09, 2026",CUST038,Customer 38,delhi,Beauty,Lip Balm Set,3,349,"₹1,047",₹419.70
+SO5131,25/02/26,CUST003,Customer 3,  Hyd ,Sports,Cricket Bat,2,1799,"₹3,598",₹983.67
+SO5132,15-06-2026,CUST035,Customer 35,chennai,Electronics,Bluetooth Speaker,4,1499,"₹5,996",₹945.98
+SO5133,"June 14, 2026",CUST006,Customer 6,BANGALORE,Electronics,Power Bank,2,999,"₹1,998",₹298.88
+SO5134,"February 22, 2026",CUST009,Customer 9,Delhi,Home & Kitchen,Electric Kettle,3,1199,"₹3,597",₹744.61
+SO5135,02/06/26,CUST050,Customer 50,Chennai,Apparel,Running Shoes,1,2499,"₹2,499",₹963.20
+SO5136,29-01-2026,,Customer 17,  Hyderabad ,Apparel,Winter Hoodie,3,1599,"₹4,797","₹1,611.10"
+SO5137,09-03-2026,CUST021,Customer 21,  Bangalore ,Apparel,Winter Hoodie,1,1599,"₹1,599",₹562.05
+SO5138,12/05/26,CUST029,Customer 29,  Delhi ,Electronics,Power Bank,3,999,"₹2,997",₹588.14
+SO5139,08/01/26,CUST020,Customer 20,Bangalore,Electronics,Laptop Stand,2,799,"₹1,598",₹270.21
+SO5140,19/01/26,CUST046,Customer 46,Hyderabad,Electronics,Power Bank,4,999,"₹3,996",₹870.10
+SO5141,"March 25, 2026",CUST041,Customer 41,chennai,Home & Kitchen,LED Desk Lamp,2,899,"₹1,798",₹462.08
+SO5142,"January 30, 2026",CUST007,Customer 7,  BANGALORE ,Beauty,Lip Balm Set,3,349,"₹1,047",₹398.01
+SO5143,16/04/26,CUST029,Customer 29,  delhi ,Apparel,Formal Shirt,4,899,"₹3,596","₹1,257.81"
+SO5144,"April 06, 2026",CUST021,Customer 21,Bangalore,Home & Kitchen,Storage Containers,2,449,₹898,₹183.26
+SO5145,"April 06, 2026",CUST028,Customer 28,  Delhi ,Electronics,Wireless Earbuds,1,1999,"₹1,999",₹325.41
+SO5146,01/04/26,CUST043,Customer 43,  BANGALORE ,Beauty,Hair Dryer,1,1299,"₹1,299",₹471.47
+SO5147,28-05-2026,CUST020,Customer 20,BANGALORE,Home & Kitchen,LED Desk Lamp,1,899,₹899,₹205.66
+SO5148,"January 30, 2026",CUST055,Customer 55,mumbai,Electronics,Bluetooth Speaker,2,1499,"₹2,998",₹540.28
+SO5149,"May 23, 2026",CUST040,Customer 40,  Chennai ,Beauty,Body Lotion,2,449,₹898,₹326.98
+SO5150,21/03/26,,Customer 12,  delhi ,Home & Kitchen,Non-Stick Pan,1,699,₹699,₹141.40
+SO5151,12-06-2026,CUST005,Customer 5,Chennai,Beauty,Lip Balm Set,1,349,₹349,₹151.00
+SO5152,"March 21, 2026",CUST022,Customer 22,  pune ,Sports,Football,1,699,₹699,₹181.16
+SO5153,22/06/26,CUST049,Customer 49,Chennai,Apparel,Denim Jacket,2,1999,"₹3,998","₹1,285.72"
+SO5154,12/05/26,CUST027,Customer 27,Delhi,Beauty,Lip Balm Set,1,349,₹349,₹139.31
+SO5155,12/01/26,CUST034,Customer 34,Pune,Beauty,Lip Balm Set,2,349,₹698,₹306.32
+SO5156,07/03/26,CUST014,Customer 14,HYDERABAD,Apparel,Running Shoes,3,2499,"₹7,497","₹2,469.25"
+SO5157,28-02-2026,CUST009,Customer 9,  delhi ,Sports,Dumbbell Set,1,2199,"₹2,199",₹646.00
+SO5158,"March 22, 2026",CUST030,Customer 30,  pune ,Sports,Yoga Mat,4,599,"₹2,396",₹721.03
+SO5159,"March 25, 2026",CUST026,Customer 26,  Bangalore ,Home & Kitchen,Non-Stick Pan,1,699,₹699,₹139.11
+SO5160,"March 04, 2026",CUST028,Customer 28,delhi,Home & Kitchen,Non-Stick Pan,3,699,"₹2,097",₹499.63
+SO5161,"February 13, 2026",CUST015,Customer 15,  Pune ,Home & Kitchen,Mixer Grinder,1,2999,"₹2,999",₹628.06
+SO5162,15-06-2026,CUST023,Customer 23,Pune,Apparel,Running Shoes,3,2499,"₹7,497","₹2,703.30"
+SO5163,17-06-2026,CUST010,Customer 10,  Hyderabad ,Apparel,Winter Hoodie,3,1599,"₹4,797","₹1,730.19"
+SO5164,"June 24, 2026",CUST049,Customer 49,  CHENNAI ,Sports,Resistance Bands,2,399,₹798,₹225.72
+SO5165,24/04/26,CUST029,Customer 29,delhi,Home & Kitchen,Electric Kettle,1,1199,"₹1,199",₹224.48
+SO5166,15/01/26,CUST030,Customer 30,  pune ,Electronics,Bluetooth Speaker,2,1499,"₹2,998",₹620.06
+SO5167,"April 29, 2026",CUST039,Customer 39,  MUMBAI ,Electronics,Laptop Stand,2,799,"₹1,598",₹264.73
+SO5168,16/06/26,CUST059,Customer 59,  hyderabad ,Electronics,Power Bank,3,999,"₹2,997",₹464.30
+SO5169,29-03-2026,CUST007,Customer 7,BANGALORE,Electronics,Power Bank,3,999,"₹2,997",₹429.36
+SO5170,06/06/26,CUST029,Customer 29,Delhi,Apparel,Formal Shirt,2,899,"₹1,798",₹642.37
+SO5171,11/06/26,CUST044,Customer 44,CHENNAI,Sports,Cricket Bat,2,1799,"₹3,598","₹1,058.55"
+SO5172,18/06/26,CUST017,Customer 17,  hyderabad ,Sports,Cricket Bat,3,1799,"₹5,397","₹1,302.44"
+SO5173,"April 11, 2026",CUST042,Customer 42,Bangalore,Home & Kitchen,Mixer Grinder,2,2999,"₹5,998","₹1,325.36"
+SO5174,"February 02, 2026",CUST042,Customer 42,  BANGALORE ,Beauty,Lip Balm Set,3,349,"₹1,047",₹395.89
+SO5175,11-05-2026,CUST042,Customer 42,bangalore,Beauty,Face Serum,2,799,"₹1,598",₹657.76
+SO5176,27-02-2026,CUST050,Customer 50,  Chennai ,Apparel,Running Shoes,2,2499,"₹4,998","₹1,619.10"
+SO5177,"May 15, 2026",CUST050,Customer 50,  Chennai ,Electronics,Laptop Stand,2,799,"₹1,598",₹312.05
+SO5178,"February 16, 2026",CUST025,Customer 25,Pune,Apparel,Winter Hoodie,1,1599,"₹1,599",₹545.16
+SO5179,"April 25, 2026",CUST040,Customer 40,  Chennai ,Apparel,Formal Shirt,1,899,₹899,₹346.06
+SO5180,27/05/26,CUST024,Customer 24,  Hyd ,Sports,Dumbbell Set,2,2199,"₹4,398","₹1,103.91"
+SO5181,21/02/26,CUST027,Customer 27,Delhi,Beauty,Body Lotion,5,449,"₹2,245",₹869.46
+SO5182,13/05/26,CUST060,Customer 60,Pune,Home & Kitchen,LED Desk Lamp,1,899,₹899,₹169.98
+SO5183,24/01/26,CUST010,Customer 10,  hyderabad ,Sports,Resistance Bands,3,399,"₹1,197",₹375.83
+SO5184,02-03-2026,CUST026,Customer 26,bangalore,Sports,Yoga Mat,2,599,"₹1,198",₹371.60
+SO5185,10/01/26,CUST051,Customer 51,pune,Electronics,Bluetooth Speaker,1,1499,"₹1,499",₹240.79
+SO5186,21/01/26,CUST040,Customer 40,Chennai,Sports,Football,1,699,₹699,₹204.67
+SO5187,15/03/26,CUST028,Customer 28,Delhi,Beauty,Body Lotion,1,449,₹449,₹190.99
+SO5188,"May 08, 2026",,Customer 5,  CHENNAI ,Beauty,Lip Balm Set,1,349,₹349,₹141.14
+SO5189,07-06-2026,CUST019,Customer 19,HYDERABAD,Apparel,Denim Jacket,1,1999,"₹1,999",₹704.39
+SO5190,15/05/26,CUST024,Customer 24,Hyderabad,Electronics,Laptop Stand,1,799,₹799,₹127.32
+SO5191,02/04/26,CUST017,Customer 17,  Hyderabad ,Sports,Cricket Bat,3,1799,"₹5,397","₹1,335.48"
+SO5192,04/02/26,CUST048,Customer 48,  Hyderabad ,Electronics,Laptop Stand,3,799,"₹2,397",₹507.63
+SO5193,16-02-2026,CUST045,Customer 45,  hyderabad ,Apparel,Formal Shirt,2,899,"₹1,798",₹686.90
+SO5194,21/02/26,CUST013,Customer 13,  Pune ,Electronics,Bluetooth Speaker,1,1499,"₹1,499",₹285.78
+SO5195,15/06/26,CUST017,Customer 17,  hyderabad ,Beauty,Lip Balm Set,1,349,₹349,₹135.11
+SO5196,"April 22, 2026",CUST008,Customer 8,  bangalore ,Home & Kitchen,Mixer Grinder,3,2999,"₹8,997","₹1,870.81"
+SO5197,05/04/26,CUST032,Customer 32,  BANGALORE ,Home & Kitchen,Electric Kettle,2,1199,"₹2,398",₹570.91
+SO5198,16/02/26,CUST039,Customer 39,MUMBAI,Electronics,Power Bank,5,999,"₹4,995","₹1,057.79"
+SO5199,"April 20, 2026",CUST029,Customer 29,Delhi,Home & Kitchen,Mixer Grinder,2,2999,"₹5,998","₹1,505.30"
+SO5200,"January 15, 2026",CUST028,Customer 28,Delhi,Home & Kitchen,LED Desk Lamp,1,899,₹899,₹217.91
+SO5201,23-06-2026,CUST010,Customer 10,Hyd,Apparel,Cotton T-Shirt,3,499,"₹1,497",₹540.96
+SO5202,"January 09, 2026",CUST025,Customer 25,Pune,Home & Kitchen,Mixer Grinder,4,2999,"₹11,996","₹2,240.03"
+SO5203,04/04/26,CUST037,Customer 37,bangalore,Sports,Yoga Mat,1,599,₹599,₹151.51
+SO5204,"May 13, 2026",CUST048,Customer 48,  Hyd ,Electronics,Wireless Earbuds,1,1999,"₹1,999",₹423.56
+SO5205,06-05-2026,CUST040,Customer 40,Chennai,Sports,Dumbbell Set,1,2199,"₹2,199",₹634.44
+SO5206,23/03/26,CUST006,Customer 6,  BANGALORE ,Apparel,Formal Shirt,3,899,"₹2,697",₹838.05
+SO5207,29-06-2026,CUST055,Customer 55,  MUMBAI ,Home & Kitchen,Mixer Grinder,1,2999,"₹2,999",₹564.17
+SO5208,07/05/26,CUST051,Customer 51,Pune,Electronics,Smartwatch,1,3499,"₹3,499",₹675.59
+SO5209,17/01/26,CUST040,Customer 40,  chennai ,Beauty,Sunscreen SPF50,4,549,"₹2,196",₹791.45
+SO5210,28-05-2026,CUST050,Customer 50,  Chennai ,Beauty,Lip Balm Set,1,349,₹349,₹130.13
+SO5211,"February 02, 2026",CUST044,Customer 44,  CHENNAI ,Sports,Football,2,699,"₹1,398",₹396.89
+SO5212,"January 15, 2026",CUST033,Customer 33,Mumbai,Apparel,Formal Shirt,4,899,"₹3,596","₹1,313.80"
+SO5213,13-05-2026,CUST023,Customer 23,  pune ,Home & Kitchen,Electric Kettle,4,1199,"₹4,796","₹1,113.42"
+SO5214,"June 07, 2026",CUST009,Customer 9,  Delhi ,Beauty,Hair Dryer,2,1299,"₹2,598",₹981.89
+SO5215,"June 04, 2026",CUST011,Customer 11,  delhi ,Beauty,Sunscreen SPF50,2,549,"₹1,098",₹457.84
+SO5216,09-03-2026,CUST042,Customer 42,BANGALORE,Electronics,Wireless Earbuds,3,1999,"₹5,997",₹953.40
+SO5217,16/03/26,CUST057,Customer 57,  HYDERABAD ,Electronics,Power Bank,2,999,"₹1,998",₹331.73
+SO5218,16/01/26,CUST030,Customer 30,Pune,Sports,Cricket Bat,1,1799,"₹1,799",₹539.20
+SO5219,23/03/26,CUST010,Customer 10,HYDERABAD,Home & Kitchen,LED Desk Lamp,1,899,₹899,₹208.54
+SO5220,01/02/26,CUST021,Customer 21,bangalore,Beauty,Face Serum,1,799,₹799,₹341.92
+SO5221,05/03/26,CUST056,Customer 56,  Pune ,Home & Kitchen,Storage Containers,2,449,₹898,₹208.88
+SO5222,30/04/26,CUST032,Customer 32,bangalore,Apparel,Denim Jacket,5,1999,"₹9,995","₹3,552.87"
+SO5223,25-02-2026,CUST030,Customer 30,pune,Sports,Resistance Bands,5,399,"₹1,995",₹493.75
+SO5224,28-01-2026,CUST035,Customer 35,  chennai ,Sports,Cricket Bat,1,1799,"₹1,799",₹484.68
+SO5225,26/05/26,CUST003,Customer 3,hyderabad,Sports,Cricket Bat,1,1799,"₹1,799",₹469.93
+SO5226,"June 09, 2026",CUST049,Customer 49,  CHENNAI ,Beauty,Lip Balm Set,2,349,₹698,₹264.90
+SO5227,23-05-2026,CUST051,Customer 51,  pune ,Sports,Cricket Bat,5,1799,"₹8,995","₹2,858.98"
+SO5228,"March 27, 2026",CUST003,Customer 3,  Hyd ,Beauty,Face Serum,1,799,₹799,₹312.77
+SO5229,23/03/26,CUST021,Customer 21,  Bangalore ,Beauty,Sunscreen SPF50,4,549,"₹2,196",₹947.27
+SO5230,"May 11, 2026",CUST022,Customer 22,pune,Home & Kitchen,LED Desk Lamp,2,899,"₹1,798",₹414.42
+SO5231,"April 17, 2026",CUST022,Customer 22,  pune ,Electronics,Bluetooth Speaker,2,1499,"₹2,998",₹610.35
+SO5232,"May 29, 2026",CUST017,Customer 17,hyderabad,Beauty,Lip Balm Set,5,349,"₹1,745",₹698.37
+SO5233,07-02-2026,CUST050,Customer 50,  CHENNAI ,Beauty,Body Lotion,3,449,"₹1,347",₹547.09
+SO5234,18/04/26,CUST002,Customer 2,hyderabad,Electronics,Smartwatch,1,3499,"₹3,499",₹627.73
+SO5235,"January 16, 2026",CUST056,Customer 56,Pune,Beauty,Lip Balm Set,3,349,"₹1,047",₹393.27
+SO5236,"February 14, 2026",CUST025,Customer 25,pune,Sports,Resistance Bands,1,399,₹399,₹118.82
+SO5237,"March 05, 2026",CUST031,Customer 31,  mumbai ,Home & Kitchen,LED Desk Lamp,1,899,₹899,₹182.01
+SO5238,06/05/26,CUST046,Customer 46,  HYDERABAD ,Home & Kitchen,Mixer Grinder,1,2999,"₹2,999",₹545.65
+SO5239,20/05/26,CUST008,Customer 8,  bangalore ,Home & Kitchen,Mixer Grinder,2,2999,"₹5,998","₹1,389.36"
+SO5240,21/01/26,CUST003,Customer 3,  HYDERABAD ,Apparel,Running Shoes,1,2499,"₹2,499",₹810.10
+SO5241,24-05-2026,CUST053,Customer 53,  HYDERABAD ,Apparel,Denim Jacket,2,1999,"₹3,998","₹1,540.18"
+SO5242,"May 16, 2026",CUST004,Customer 4,Delhi,Apparel,Denim Jacket,2,1999,"₹3,998","₹1,544.48"
+SO5243,"February 05, 2026",CUST007,Customer 7,Bangalore,Home & Kitchen,Storage Containers,2,449,₹898,₹227.36
+SO5244,15/03/26,CUST042,Customer 42,  bangalore ,Sports,Football,1,699,₹699,₹188.46
+SO5245,10/01/26,CUST015,Customer 15,Pune,Electronics,Laptop Stand,2,799,"₹1,598",₹225.70
+SO5246,16-03-2026,CUST051,Customer 51,  Pune ,Electronics,Power Bank,2,999,"₹1,998",₹428.10
+SO5247,20-05-2026,CUST030,Customer 30,pune,Home & Kitchen,Mixer Grinder,5,2999,"₹14,995","₹3,212.75"
+SO5248,"April 28, 2026",CUST022,Customer 22,  pune ,Apparel,Cotton T-Shirt,1,499,₹499,₹193.28
+SO5249,"February 14, 2026",CUST044,Customer 44,  CHENNAI ,Home & Kitchen,LED Desk Lamp,3,899,"₹2,697",₹693.37
+SO5250,25-01-2026,CUST006,Customer 6,  Bangalore ,Beauty,Hair Dryer,1,1299,"₹1,299",₹556.28
+SO5251,10/03/26,CUST025,Customer 25,  pune ,Electronics,Bluetooth Speaker,1,1499,"₹1,499",₹245.17
+SO5252,20/06/26,CUST045,Customer 45,Hyderabad,Home & Kitchen,Mixer Grinder,1,2999,"₹2,999",₹632.21
+SO5253,"March 17, 2026",CUST045,Customer 45,  HYDERABAD ,Beauty,Hair Dryer,1,1299,"₹1,299",₹556.09
+SO5254,05/06/26,CUST030,Customer 30,  pune ,Sports,Dumbbell Set,3,2199,"₹6,597","₹1,750.54"
+SO5255,"June 02, 2026",CUST049,Customer 49,  Chennai ,Beauty,Sunscreen SPF50,1,549,₹549,₹205.08
+SO5256,21-05-2026,CUST008,Customer 8,BANGALORE,Electronics,Laptop Stand,1,799,₹799,₹147.45
+SO5257,22-02-2026,CUST029,Customer 29,delhi,Home & Kitchen,LED Desk Lamp,1,899,₹899,₹229.15
+SO5258,"April 27, 2026",CUST009,Customer 9,  Delhi ,Electronics,Power Bank,2,999,"₹1,998",₹390.97
+SO5259,25-02-2026,CUST017,Customer 17,  Hyderabad ,Electronics,Power Bank,3,999,"₹2,997",₹556.26
+SO5260,01/05/26,CUST060,Customer 60,  Pune ,Beauty,Face Serum,4,799,"₹3,196","₹1,175.41"
+SO5261,07-04-2026,CUST058,Customer 58,  mumbai ,Sports,Cricket Bat,1,1799,"₹1,799",₹520.27
+SO5262,"January 31, 2026",CUST042,Customer 42,Bangalore,Beauty,Sunscreen SPF50,4,549,"₹2,196",₹964.49
+SO5263,"March 18, 2026",CUST049,Customer 49,chennai,Apparel,Cotton T-Shirt,1,499,₹499,₹160.28
+SO5264,09-02-2026,CUST016,Customer 16,  mumbai ,Sports,Dumbbell Set,2,2199,"₹4,398","₹1,237.89"
+SO5265,07-06-2026,CUST052,Customer 52,Chennai,Electronics,Wireless Earbuds,2,1999,"₹3,998",₹840.34
+SO5266,"January 13, 2026",CUST039,Customer 39,Mumbai,Electronics,Power Bank,2,999,"₹1,998",₹398.12
+SO5267,"January 15, 2026",CUST049,Customer 49,Chennai,Beauty,Sunscreen SPF50,4,549,"₹2,196",₹913.01
+SO5268,22-06-2026,CUST037,Customer 37,bangalore,Beauty,Hair Dryer,2,1299,"₹2,598","₹1,081.28"
+SO5269,"January 16, 2026",CUST027,Customer 27,  Delhi ,Beauty,Sunscreen SPF50,1,549,₹549,₹213.43
+SO5270,"May 15, 2026",CUST042,Customer 42,bangalore,Electronics,Bluetooth Speaker,2,1499,"₹2,998",₹490.14
+SO5271,03/03/26,CUST049,Customer 49,Chennai,Sports,Dumbbell Set,2,2199,"₹4,398","₹1,340.29"
+SO5272,17/04/26,CUST036,Customer 36,hyderabad,Sports,Yoga Mat,1,599,₹599,₹182.58
+SO5273,18-05-2026,CUST055,Customer 55,MUMBAI,Electronics,Power Bank,1,999,₹999,₹209.16
+SO5274,18/02/26,CUST003,Customer 3,  hyderabad ,Beauty,Body Lotion,4,449,"₹1,796",₹777.77
+SO5275,31-01-2026,CUST014,Customer 14,  Hyd ,Home & Kitchen,Non-Stick Pan,4,699,"₹2,796",₹617.66
+SO5276,14/03/26,CUST036,Customer 36,Hyd,Sports,Dumbbell Set,1,2199,"₹2,199",₹615.99
+SO5277,"April 30, 2026",CUST033,Customer 33,  Mumbai ,Home & Kitchen,Mixer Grinder,4,2999,"₹11,996","₹2,925.39"
+SO5278,"May 25, 2026",CUST021,Customer 21,Bangalore,Apparel,Running Shoes,1,2499,"₹2,499",₹904.63
+SO5279,09/02/26,CUST047,Customer 47,  Mumbai ,Beauty,Body Lotion,1,449,₹449,₹186.85
+SO5280,25/06/26,CUST036,Customer 36,HYDERABAD,Apparel,Formal Shirt,2,899,"₹1,798",₹671.85
+SO5281,01-04-2026,CUST011,Customer 11,Delhi,Sports,Football,3,699,"₹2,097",₹652.59
+SO5282,20-01-2026,CUST034,Customer 34,  Pune ,Beauty,Face Serum,1,799,₹799,₹309.24
+SO5283,25/02/26,CUST046,Customer 46,  Hyd ,Apparel,Cotton T-Shirt,1,499,₹499,₹169.68
+SO5284,"January 02, 2026",CUST043,Customer 43,BANGALORE,Beauty,Lip Balm Set,2,349,₹698,₹256.53
+SO5285,28-06-2026,CUST019,Customer 19,Hyd,Home & Kitchen,LED Desk Lamp,1,899,₹899,₹203.41
+SO5286,06/03/26,CUST013,Customer 13,pune,Apparel,Denim Jacket,2,1999,"₹3,998","₹1,250.88"
+SO5287,28/06/26,CUST037,Customer 37,  Bangalore ,Sports,Football,1,699,₹699,₹193.80
+SO5288,22-05-2026,CUST026,Customer 26,  bangalore ,Electronics,Wireless Earbuds,1,1999,"₹1,999",₹366.64
+SO5289,26-03-2026,CUST055,Customer 55,  MUMBAI ,Electronics,Power Bank,1,999,₹999,₹162.76
+SO5290,26/05/26,CUST058,Customer 58,mumbai,Apparel,Denim Jacket,4,1999,"₹7,996","₹2,856.70"
+SO5291,15-02-2026,CUST037,Customer 37,  bangalore ,Home & Kitchen,LED Desk Lamp,2,899,"₹1,798",₹328.03
+SO5292,03/03/26,CUST020,Customer 20,  BANGALORE ,Sports,Yoga Mat,1,599,₹599,₹145.55
+SO5293,21-01-2026,CUST051,Customer 51,pune,Sports,Dumbbell Set,5,2199,"₹10,995","₹3,362.36"
+SO5294,02/06/26,CUST039,Customer 39,mumbai,Electronics,Bluetooth Speaker,3,1499,"₹4,497",₹759.16
+SO5295,07-04-2026,CUST015,Customer 15,  pune ,Sports,Football,1,699,₹699,₹174.87
+SO5296,19/01/26,CUST019,Customer 19,  Hyderabad ,Electronics,Laptop Stand,3,799,"₹2,397",₹435.73
+SO5297,24/01/26,CUST021,Customer 21,  Bangalore ,Apparel,Formal Shirt,1,899,₹899,₹334.07
+SO5298,"April 25, 2026",CUST006,Customer 6,BANGALORE,Electronics,Smartwatch,1,3499,"₹3,499",₹550.27
+SO5299,03/06/26,,Customer 36,HYDERABAD,Electronics,Bluetooth Speaker,1,1499,"₹1,499",₹284.56
+SO5300,"March 04, 2026",CUST058,Customer 58,MUMBAI,Electronics,Laptop Stand,5,799,"₹3,995",₹586.58
+SO5301,07-02-2026,CUST020,Customer 20,Bangalore,Apparel,Running Shoes,1,2499,"₹2,499",₹785.02
+SO5302,"March 05, 2026",CUST024,Customer 24,Hyd,Sports,Yoga Mat,1,599,₹599,₹169.22
+SO5303,27/03/26,CUST001,Customer 1,delhi,Apparel,Running Shoes,4,2499,"₹9,996","₹3,531.10"
+SO5304,27/06/26,CUST020,Customer 20,  Bangalore ,Beauty,Sunscreen SPF50,1,549,₹549,₹225.64
+SO5305,06/05/26,CUST048,Customer 48,  hyderabad ,Home & Kitchen,Mixer Grinder,2,2999,"₹5,998","₹1,428.05"
+SO5306,"February 21, 2026",CUST008,Customer 8,  BANGALORE ,Sports,Cricket Bat,4,1799,"₹7,196","₹2,288.82"
+SO5307,16/03/26,CUST046,Customer 46,Hyderabad,Electronics,Power Bank,1,999,₹999,₹181.12
+SO5308,19-04-2026,CUST017,Customer 17,  Hyd ,Home & Kitchen,Electric Kettle,2,1199,"₹2,398",₹493.60
+SO5309,"June 27, 2026",CUST035,Customer 35,  chennai ,Beauty,Lip Balm Set,2,349,₹698,₹295.68
+SO5310,"January 28, 2026",CUST041,Customer 41,Chennai,Beauty,Body Lotion,4,449,"₹1,796",₹685.47
+SO5311,23/06/26,CUST037,Customer 37,BANGALORE,Beauty,Face Serum,5,799,"₹3,995","₹1,578.50"
+SO5312,26/02/26,CUST001,Customer 1,Delhi,Sports,Yoga Mat,1,599,₹599,₹147.52
+SO5313,07-01-2026,CUST010,Customer 10,  Hyd ,Beauty,Body Lotion,1,449,₹449,₹162.55
+SO5314,06/02/26,CUST054,Customer 54,  delhi ,Electronics,Wireless Earbuds,4,1999,"₹7,996","₹1,735.23"
+SO5315,23/04/26,CUST023,Customer 23,pune,Beauty,Lip Balm Set,2,349,₹698,₹297.96
+SO5316,28-01-2026,CUST055,Customer 55,  MUMBAI ,Electronics,Wireless Earbuds,1,1999,"₹1,999",₹391.16
+SO5317,24/05/26,CUST036,Customer 36,Hyd,Beauty,Sunscreen SPF50,1,549,₹549,₹215.60
+SO5318,"April 12, 2026",CUST041,Customer 41,Chennai,Apparel,Denim Jacket,2,1999,"₹3,998","₹1,294.81"
+SO5319,24/02/26,CUST025,Customer 25,  Pune ,Beauty,Lip Balm Set,1,349,₹349,₹130.01
+SO5320,18/05/26,CUST007,Customer 7,Bangalore,Electronics,Laptop Stand,3,799,"₹2,397",₹383.57
+SO5321,"March 22, 2026",CUST034,Customer 34,pune,Home & Kitchen,Storage Containers,5,449,"₹2,245",₹502.74
+SO5322,22/06/26,CUST040,Customer 40,  CHENNAI ,Home & Kitchen,Storage Containers,1,449,₹449,₹106.49
+SO5323,30/01/26,CUST008,Customer 8,  Bangalore ,Apparel,Running Shoes,1,2499,"₹2,499",₹906.68
+SO5324,19/04/26,CUST009,Customer 9,  Delhi ,Sports,Resistance Bands,2,399,₹798,₹209.39
+SO5325,05/02/26,CUST011,Customer 11,  Delhi ,Apparel,Winter Hoodie,2,1599,"₹3,198","₹1,235.67"
+SO5326,"April 09, 2026",CUST032,Customer 32,BANGALORE,Home & Kitchen,Non-Stick Pan,1,699,₹699,₹167.08
+SO5327,06-05-2026,CUST046,Customer 46,  hyderabad ,Sports,Football,3,699,"₹2,097",₹596.28
+SO5328,18-05-2026,CUST003,Customer 3,  HYDERABAD ,Apparel,Running Shoes,1,2499,"₹2,499",₹896.99
+SO5329,"January 30, 2026",CUST033,Customer 33,mumbai,Sports,Resistance Bands,1,399,₹399,₹109.15
+SO5330,"April 19, 2026",CUST035,Customer 35,  Chennai ,Electronics,Power Bank,1,999,₹999,₹159.66
+SO5331,23-01-2026,CUST029,Customer 29,delhi,Home & Kitchen,Non-Stick Pan,1,699,₹699,₹145.73
+SO5332,11-06-2026,CUST056,Customer 56,  pune ,Beauty,Hair Dryer,3,1299,"₹3,897","₹1,639.19"
+SO5333,"March 13, 2026",CUST037,Customer 37,  BANGALORE ,Apparel,Cotton T-Shirt,1,499,₹499,₹155.26
+SO5334,12-05-2026,CUST037,Customer 37,  BANGALORE ,Home & Kitchen,Mixer Grinder,1,2999,"₹2,999",₹567.67
+SO5335,02-02-2026,CUST018,Customer 18,hyderabad,Sports,Yoga Mat,4,599,"₹2,396",₹583.86
+SO5336,"June 11, 2026",CUST032,Customer 32,bangalore,Apparel,Formal Shirt,1,899,₹899,₹281.62
+SO5337,27/06/26,CUST033,Customer 33,mumbai,Electronics,Power Bank,3,999,"₹2,997",₹624.69
+SO5338,"June 12, 2026",CUST047,Customer 47,MUMBAI,Electronics,Wireless Earbuds,5,1999,"₹9,995","₹1,961.94"
+SO5339,24/02/26,CUST014,Customer 14,Hyd,Beauty,Lip Balm Set,5,349,"₹1,745",₹694.39
+SO5340,"May 05, 2026",CUST009,Customer 9,delhi,Beauty,Body Lotion,2,449,₹898,₹330.31
+SO5341,10/02/26,,Customer 8,  bangalore ,Sports,Yoga Mat,4,599,"₹2,396",₹669.27
+SO5342,10-02-2026,CUST057,Customer 57,HYDERABAD,Apparel,Denim Jacket,2,1999,"₹3,998","₹1,390.82"
+SO5343,20/03/26,CUST004,Customer 4,  Delhi ,Home & Kitchen,Electric Kettle,1,1199,"₹1,199",₹232.43
+SO5344,"June 01, 2026",CUST031,Customer 31,Mumbai,Electronics,Smartwatch,1,3499,"₹3,499",₹611.30
+SO5345,03-02-2026,CUST056,Customer 56,pune,Home & Kitchen,Non-Stick Pan,1,699,₹699,₹148.10
+SO5346,18/03/26,CUST021,Customer 21,  Bangalore ,Electronics,Wireless Earbuds,1,1999,"₹1,999",₹378.35
+SO5347,"January 03, 2026",CUST005,Customer 5,CHENNAI,Apparel,Denim Jacket,2,1999,"₹3,998","₹1,442.51"
+SO5348,25-06-2026,CUST059,Customer 59,Hyd,Apparel,Denim Jacket,1,1999,"₹1,999",₹626.94
+SO5349,20-04-2026,CUST047,Customer 47,  mumbai ,Electronics,Laptop Stand,1,799,₹799,₹135.81
+SO5350,"June 05, 2026",CUST039,Customer 39,  mumbai ,Apparel,Winter Hoodie,2,1599,"₹3,198","₹1,151.50"
+SO5351,18/02/26,CUST034,Customer 34,  pune ,Home & Kitchen,Electric Kettle,2,1199,"₹2,398",₹528.16
+SO5352,"May 08, 2026",CUST025,Customer 25,Pune,Apparel,Formal Shirt,1,899,₹899,₹340.29
+SO5353,26/05/26,CUST009,Customer 9,delhi,Home & Kitchen,Mixer Grinder,1,2999,"₹2,999",₹697.85
+SO5354,04-01-2026,CUST002,Customer 2,HYDERABAD,Sports,Yoga Mat,2,599,"₹1,198",₹303.14
+SO5355,09/05/26,CUST019,Customer 19,Hyd,Sports,Resistance Bands,2,399,₹798,₹196.03
+SO5356,22-01-2026,CUST040,Customer 40,chennai,Beauty,Body Lotion,1,449,₹449,₹184.72
+SO5357,"June 12, 2026",CUST021,Customer 21,BANGALORE,Apparel,Winter Hoodie,1,1599,"₹1,599",₹499.08
+SO5358,22/04/26,CUST004,Customer 4,Delhi,Sports,Dumbbell Set,1,2199,"₹2,199",₹630.81
+SO5359,29-06-2026,CUST001,Customer 1,Delhi,Apparel,Cotton T-Shirt,3,499,"₹1,497",₹576.67
+SO5360,10-03-2026,CUST011,Customer 11,Delhi,Beauty,Hair Dryer,1,1299,"₹1,299",₹527.44
+SO5361,28/05/26,CUST017,Customer 17,Hyderabad,Beauty,Face Serum,3,799,"₹2,397",₹937.36
+SO5362,"March 07, 2026",CUST011,Customer 11,Delhi,Sports,Resistance Bands,1,399,₹399,₹116.29
+SO5363,04-01-2026,CUST003,Customer 3,hyderabad,Beauty,Face Serum,4,799,"₹3,196","₹1,267.73"
+SO5364,10-01-2026,CUST060,Customer 60,pune,Apparel,Denim Jacket,5,1999,"₹9,995","₹3,534.73"
+SO5365,"April 06, 2026",CUST053,Customer 53,Hyderabad,Home & Kitchen,Mixer Grinder,1,2999,"₹2,999",₹765.70
+SO5366,18/01/26,CUST003,Customer 3,Hyd,Apparel,Winter Hoodie,5,1599,"₹7,995","₹2,725.40"
+SO5367,"February 21, 2026",CUST030,Customer 30,  pune ,Electronics,Laptop Stand,1,799,₹799,₹173.30
+SO5368,"May 07, 2026",CUST024,Customer 24,  hyderabad ,Apparel,Formal Shirt,2,899,"₹1,798",₹687.61
+SO5369,"January 07, 2026",CUST001,Customer 1,  Delhi ,Apparel,Denim Jacket,4,1999,"₹7,996","₹2,604.00"
+SO5370,07-04-2026,CUST001,Customer 1,  delhi ,Electronics,Bluetooth Speaker,3,1499,"₹4,497",₹654.53
+SO5371,06-02-2026,CUST004,Customer 4,delhi,Sports,Football,5,699,"₹3,495",₹866.98
+SO5372,"April 28, 2026",CUST045,Customer 45,Hyderabad,Beauty,Lip Balm Set,4,349,"₹1,396",₹504.60
+SO5373,22-04-2026,CUST038,Customer 38,  Delhi ,Sports,Yoga Mat,2,599,"₹1,198",₹296.57
+SO5374,01-03-2026,CUST021,Customer 21,  Bangalore ,Sports,Cricket Bat,2,1799,"₹3,598","₹1,060.12"
+SO5375,30/04/26,CUST007,Customer 7,bangalore,Electronics,Smartwatch,1,3499,"₹3,499",₹509.79
+SO5376,31-01-2026,CUST020,Customer 20,Bangalore,Apparel,Formal Shirt,2,899,"₹1,798",₹603.26
+SO5377,25-03-2026,CUST014,Customer 14,  hyderabad ,Beauty,Face Serum,3,799,"₹2,397","₹1,024.93"
+SO5378,08-03-2026,CUST004,Customer 4,  Delhi ,Sports,Resistance Bands,2,399,₹798,₹193.01
+SO5379,27-01-2026,,Customer 16,  Mumbai ,Beauty,Body Lotion,1,449,₹449,₹190.90
+SO5380,"April 06, 2026",CUST013,Customer 13,  Pune ,Apparel,Denim Jacket,3,1999,"₹5,997","₹1,994.29"
+SO5381,15-06-2026,CUST005,Customer 5,  chennai ,Electronics,Wireless Earbuds,1,1999,"₹1,999",₹298.76
+SO5382,"January 13, 2026",CUST003,Customer 3,  hyderabad ,Home & Kitchen,Non-Stick Pan,4,699,"₹2,796",₹659.13
+SO5383,14-02-2026,CUST025,Customer 25,pune,Sports,Yoga Mat,2,599,"₹1,198",₹347.80
+SO5384,"June 07, 2026",CUST003,Customer 3,hyderabad,Sports,Dumbbell Set,2,2199,"₹4,398","₹1,364.25"
+SO5385,09/04/26,CUST004,Customer 4,  Delhi ,Beauty,Lip Balm Set,1,349,₹349,₹146.16
+SO5386,20/05/26,CUST041,Customer 41,Chennai,Beauty,Sunscreen SPF50,5,549,"₹2,745","₹1,164.64"
+SO5387,09/05/26,CUST023,Customer 23,pune,Beauty,Lip Balm Set,4,349,"₹1,396",₹534.06
+SO5388,13/03/26,CUST002,Customer 2,  Hyderabad ,Beauty,Sunscreen SPF50,4,549,"₹2,196",₹821.73
+SO5389,"March 03, 2026",CUST007,Customer 7,  bangalore ,Apparel,Denim Jacket,1,1999,"₹1,999",₹739.73
+SO5390,10-04-2026,CUST037,Customer 37,  bangalore ,Electronics,Smartwatch,3,3499,"₹10,497","₹2,147.13"
+SO5391,"April 01, 2026",CUST002,Customer 2,  hyderabad ,Home & Kitchen,LED Desk Lamp,3,899,"₹2,697",₹699.17
+SO5392,10-01-2026,CUST020,Customer 20,Bangalore,Sports,Resistance Bands,1,399,₹399,₹108.93
+SO5393,07-06-2026,CUST001,Customer 1,Delhi,Beauty,Lip Balm Set,1,349,₹349,₹136.03
+SO5394,"February 06, 2026",CUST002,Customer 2,  Hyderabad ,Home & Kitchen,Non-Stick Pan,1,699,₹699,₹169.24
+SO5395,19-03-2026,CUST038,Customer 38,  delhi ,Home & Kitchen,Storage Containers,1,449,₹449,₹93.06
+SO5396,"May 24, 2026",CUST042,Customer 42,BANGALORE,Sports,Football,1,699,₹699,₹219.81
+SO5397,26-06-2026,CUST025,Customer 25,pune,Beauty,Sunscreen SPF50,1,549,₹549,₹235.34
+SO5398,26-05-2026,CUST055,Customer 55,  Mumbai ,Beauty,Lip Balm Set,5,349,"₹1,745",₹688.09
+SO5399,08/05/26,CUST041,Customer 41,Chennai,Beauty,Sunscreen SPF50,2,549,"₹1,098",₹461.24
+SO5400,"January 23, 2026",CUST041,Customer 41,  CHENNAI ,Home & Kitchen,Electric Kettle,4,1199,"₹4,796","₹1,152.78"
+SO5401,27/06/26,CUST017,Customer 17,Hyderabad,Sports,Yoga Mat,1,599,₹599,₹148.70
+SO5402,18/04/26,CUST025,Customer 25,Pune,Electronics,Wireless Earbuds,1,1999,"₹1,999",₹424.20
+SO5403,"May 28, 2026",CUST007,Customer 7,BANGALORE,Beauty,Lip Balm Set,3,349,"₹1,047",₹419.24
+SO5404,27/01/26,CUST002,Customer 2,Hyderabad,Electronics,Bluetooth Speaker,1,1499,"₹1,499",₹308.97
+SO5405,"March 28, 2026",CUST058,Customer 58,  MUMBAI ,Electronics,Laptop Stand,5,799,"₹3,995",₹661.59
+SO5406,10-02-2026,CUST039,Customer 39,  Mumbai ,Sports,Dumbbell Set,4,2199,"₹8,796","₹2,741.20"
+SO5407,"May 19, 2026",CUST047,Customer 47,mumbai,Sports,Resistance Bands,4,399,"₹1,596",₹432.73
+SO5408,06-05-2026,CUST037,Customer 37,Bangalore,Electronics,Power Bank,2,999,"₹1,998",₹281.45
+SO5409,07-01-2026,CUST031,Customer 31,  Mumbai ,Home & Kitchen,LED Desk Lamp,1,899,₹899,₹226.94
+SO5410,"May 01, 2026",CUST020,Customer 20,  bangalore ,Sports,Yoga Mat,3,599,"₹1,797",₹444.40
+SO5411,05/04/26,CUST024,Customer 24,hyderabad,Sports,Dumbbell Set,4,2199,"₹8,796","₹2,335.73"
+SO5412,"January 16, 2026",CUST054,Customer 54,Delhi,Home & Kitchen,Electric Kettle,1,1199,"₹1,199",₹306.95
+SO5413,"May 31, 2026",CUST027,Customer 27,Delhi,Home & Kitchen,LED Desk Lamp,5,899,"₹4,495","₹1,150.94"
+SO5414,02-05-2026,CUST035,Customer 35,CHENNAI,Beauty,Lip Balm Set,2,349,₹698,₹283.30
+SO5415,"May 27, 2026",CUST037,Customer 37,  BANGALORE ,Electronics,Laptop Stand,4,799,"₹3,196",₹608.99
+SO5416,19-02-2026,CUST011,Customer 11,  Delhi ,Sports,Dumbbell Set,5,2199,"₹10,995","₹3,033.25"
+SO5417,02/06/26,CUST053,Customer 53,  HYDERABAD ,Sports,Dumbbell Set,2,2199,"₹4,398","₹1,158.68"
+SO5418,22/05/26,CUST025,Customer 25,  pune ,Electronics,Wireless Earbuds,2,1999,"₹3,998",₹664.84
+SO5419,18/04/26,CUST038,Customer 38,  Delhi ,Electronics,Laptop Stand,2,799,"₹1,598",₹309.69
+SO5420,"January 26, 2026",CUST060,Customer 60,  pune ,Beauty,Face Serum,1,799,₹799,₹335.73
+SO5017,19-01-2026,CUST038,Customer 38,Delhi,Beauty,Sunscreen SPF50,1,549,₹549,₹211.00
+SO5025,"February 25, 2026",CUST010,Customer 10,Hyderabad,Beauty,Lip Balm Set,1,349,₹349,₹138.37
+SO5042,26-03-2026,CUST043,Customer 43,bangalore,Apparel,Cotton T-Shirt,1,499,₹499,₹174.46
+SO5032,"January 03, 2026",CUST052,Customer 52,  CHENNAI ,Home & Kitchen,LED Desk Lamp,2,899,"₹1,798",₹348.17
+SO5037,30/05/26,CUST003,Customer 3,hyderabad,Apparel,Winter Hoodie,3,1599,"₹4,797","₹1,603.97"
+SO5039,02-03-2026,CUST048,Customer 48,hyderabad,Sports,Resistance Bands,1,399,₹399,₹117.60
